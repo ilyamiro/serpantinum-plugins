@@ -4,8 +4,8 @@
     {
       "id": "serpantinum.bongo-cat",
       "repo": "ilyamiro/serpantinum-bongo-cat",
-      "commit": "b008ef726b1c562c3f54e48f433476ebe6e201f0",
-      "version": "1.0.0",
+      "commit": "8647372892d2bec0d495394db655a9662b6cd960",
+      "version": "1.0.1",
       "name": "Bongo Cat",
       "description": "A cat that drums along while you type and while music plays",
       "authors": [
@@ -29,9 +29,9 @@
         "settings",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-bongo-cat/b008ef726b1c562c3f54e48f433476ebe6e201f0/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-bongo-cat/8647372892d2bec0d495394db655a9662b6cd960/preview.png",
       "addedAt": "2026-12-26T19:55:06Z",
-      "approvedAt": "2026-12-26T19:55:06Z"
+      "approvedAt": "2026-12-26T21:08:02Z"
     },
     {
       "id": "serpantinum.dice",
