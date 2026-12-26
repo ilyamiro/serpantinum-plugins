@@ -36,8 +36,8 @@
     {
       "id": "serpantinum.dice",
       "repo": "ilyamiro/serpantinum-dice",
-      "commit": "bffd459c50b04190d26dcec4c06c111ef7652a50",
-      "version": "1.1.0",
+      "commit": "2a55c2801be9e7272999d8e9b4c7de338ce0e144",
+      "version": "1.1.1",
       "name": "Dice",
       "description": "Roll up to six dice, from d4 to d100, in the quick actions panel",
       "authors": [
@@ -56,9 +56,9 @@
       "contributes": [
         "quickActions"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-dice/bffd459c50b04190d26dcec4c06c111ef7652a50/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-dice/2a55c2801be9e7272999d8e9b4c7de338ce0e144/preview.png",
       "addedAt": "2026-12-26T19:54:53Z",
-      "approvedAt": "2026-12-26T19:59:03Z"
+      "approvedAt": "2026-12-26T23:15:35Z"
     }
   ],
   "revoked": [
