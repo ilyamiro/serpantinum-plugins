@@ -2,6 +2,30 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "dantyro.quick-games",
+      "repo": "Dantyro/serpantinum-quick-games",
+      "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
+      "version": "1.4.1",
+      "name": "Quick Games",
+      "description": "Quick Actions games with Minesweeper, Snake, Tic-tac-toe and Memory in seven languages.",
+      "authors": [
+        "Dantyro"
+      ],
+      "tags": [
+        "games",
+        "fun"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "quickActions"
+      ],
+      "preview": "https://raw.githubusercontent.com/Dantyro/serpantinum-quick-games/da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b/preview.png",
+      "addedAt": "2026-12-26T23:56:07Z",
+      "approvedAt": "2026-12-26T23:56:07Z"
+    },
+    {
       "id": "serpantinum.bongo-cat",
       "repo": "ilyamiro/serpantinum-bongo-cat",
       "commit": "8647372892d2bec0d495394db655a9662b6cd960",
