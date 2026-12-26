@@ -59,26 +59,14 @@
       "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-dice/bffd459c50b04190d26dcec4c06c111ef7652a50/preview.png",
       "addedAt": "2026-12-26T19:54:53Z",
       "approvedAt": "2026-12-26T19:59:03Z"
-    },
-    {
-      "id": "serpantinum.plugin-test",
-      "repo": "ilyamiro/serpantinum-plugin-test",
-      "commit": "3a07d19627dbd2736f2b6887d192a299d2c95950",
-      "version": "1.0.0",
-      "name": "Plugin test",
-      "description": "Only for testing the marketplace. Do not install it",
-      "authors": [
-        "ilyamiro"
-      ],
-      "api": 1,
-      "license": "MIT",
-      "contributes": [
-        "barModules"
-      ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-plugin-test/3a07d19627dbd2736f2b6887d192a299d2c95950/preview.png",
-      "addedAt": "2026-12-26T20:02:08Z",
-      "approvedAt": "2026-12-26T20:02:08Z"
     }
   ],
-  "revoked": []
+  "revoked": [
+    {
+      "id": "serpantinum.plugin-test",
+      "commit": null,
+      "reason": "Only a test",
+      "at": "2026-12-26T20:05:45Z"
+    }
+  ]
 }
