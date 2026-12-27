@@ -114,8 +114,8 @@
     {
       "id": "mrquster.live-translate",
       "repo": "MrQuster/serpantinum-live-translate",
-      "commit": "5714230787c5881f84a9f39fcfb23a3d0c3db2aa",
-      "version": "1.0.0",
+      "commit": "b05fb6c8e19dc598a6a46ba5818812849ee5bf7a",
+      "version": "1.0.1",
       "name": "Live Translate",
       "description": "Translates selected text, clipboard, or typed phrases in a native overlay via Google Translate (MyMemory fallback)",
       "authors": [
@@ -142,9 +142,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-live-translate/5714230787c5881f84a9f39fcfb23a3d0c3db2aa/preview.png",
+      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-live-translate/b05fb6c8e19dc598a6a46ba5818812849ee5bf7a/preview.png",
       "addedAt": "2026-12-27T15:21:22Z",
-      "approvedAt": "2026-12-27T15:21:22Z"
+      "approvedAt": "2026-12-27T16:08:26Z"
     },
     {
       "id": "pzwt4cc.folder-widget",
