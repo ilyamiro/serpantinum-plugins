@@ -26,6 +26,38 @@
       "approvedAt": "2026-12-26T23:56:07Z"
     },
     {
+      "id": "pzwt4cc.folder-widget",
+      "repo": "pzwt4cc/FolderWidget",
+      "commit": "a34e22cf473d18a0ecc6430983f2f091b0ac9783",
+      "version": "0.3.0",
+      "name": "App Folder",
+      "description": "Smartphone-style large folder widget with customizable layouts (3x3, 4x2, 4x1, 1x4), optional mini-preview tile, and an expandable app popup.",
+      "authors": [
+        "pzwt4cc"
+      ],
+      "icon": "󰉋",
+      "tags": [
+        "launcher",
+        "apps",
+        "folder",
+        "widget"
+      ],
+      "permissions": [
+        "exec",
+        "compositor"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "widgets",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/pzwt4cc/FolderWidget/a34e22cf473d18a0ecc6430983f2f091b0ac9783/preview.png",
+      "addedAt": "2026-12-27T11:26:22Z",
+      "approvedAt": "2026-12-27T11:26:22Z"
+    },
+    {
       "id": "serpantinum.bongo-cat",
       "repo": "ilyamiro/serpantinum-bongo-cat",
       "commit": "8647372892d2bec0d495394db655a9662b6cd960",
