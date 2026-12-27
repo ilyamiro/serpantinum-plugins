@@ -115,8 +115,8 @@
     {
       "id": "dantyro.window-meter",
       "repo": "Dantyro/serpantinum-window-meter",
-      "commit": "352ab0b48582627f0162ff6879a535a9e6203493",
-      "version": "1.2.0",
+      "commit": "b9e4d9a1c847b580fd9761f532f70376748d4893",
+      "version": "1.2.1",
       "name": "Window Meter",
       "description": "Monitor CPU, memory and process count for the focused Hyprland window in a themed, resizable panel.",
       "authors": [
@@ -136,9 +136,9 @@
         "barModules",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/Dantyro/serpantinum-window-meter/352ab0b48582627f0162ff6879a535a9e6203493/preview.png",
+      "preview": "https://raw.githubusercontent.com/Dantyro/serpantinum-window-meter/b9e4d9a1c847b580fd9761f532f70376748d4893/preview.png",
       "addedAt": "2026-12-27T22:40:01Z",
-      "approvedAt": "2026-12-27T22:40:01Z"
+      "approvedAt": "2026-12-27T23:33:22Z"
     },
     {
       "id": "eclipsefatima.wireless-battery",
