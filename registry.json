@@ -2,6 +2,43 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "blueberry.keybinds",
+      "repo": "BlueBerry2100/serpantinum-keybinds-plugin",
+      "commit": "ab7f15cdec5df7112b2b06df68fb03cb5844185f",
+      "version": "2.2.2",
+      "name": "Keyboard shortcuts",
+      "description": "Search, record and edit keyboard shortcuts for Hyprland, Niri, Sway, Mango and Umbriel. Check conflicts before saving.",
+      "authors": [
+        "BlueBerry2100"
+      ],
+      "icon": "",
+      "tags": [
+        "keyboard",
+        "shortcuts",
+        "keybindings",
+        "hotkeys",
+        "hyprland",
+        "niri",
+        "sway",
+        "mango",
+        "umbriel"
+      ],
+      "permissions": [
+        "exec",
+        "compositor"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "menuItems",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/BlueBerry2100/serpantinum-keybinds-plugin/ab7f15cdec5df7112b2b06df68fb03cb5844185f/preview.png",
+      "addedAt": "2026-12-27T13:49:49Z",
+      "approvedAt": "2026-12-27T13:49:49Z"
+    },
+    {
       "id": "dantyro.quick-games",
       "repo": "Dantyro/serpantinum-quick-games",
       "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
