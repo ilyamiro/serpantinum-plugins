@@ -2,6 +2,30 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "archupdater.packages",
+      "repo": "saivan4ick/serpantinum-arch-updater",
+      "commit": "ada65bf684b92a0f7a19ead13b70f1fa37ec7425",
+      "version": "1.0.0",
+      "name": "Arch updates",
+      "description": "View available Arch Linux package updates and update the system",
+      "authors": [
+        "saivan"
+      ],
+      "icon": "󰏖",
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups"
+      ],
+      "preview": "https://raw.githubusercontent.com/saivan4ick/serpantinum-arch-updater/ada65bf684b92a0f7a19ead13b70f1fa37ec7425/preview.jpg",
+      "addedAt": "2026-12-27T17:23:05Z",
+      "approvedAt": "2026-12-27T17:23:05Z"
+    },
+    {
       "id": "blueberry.keybinds",
       "repo": "BlueBerry2100/serpantinum-keybinds-plugin",
       "commit": "ab7f15cdec5df7112b2b06df68fb03cb5844185f",
