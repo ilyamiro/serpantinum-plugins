@@ -118,6 +118,49 @@
       "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-phone-connect/7a4c4323d33a8be501af616dd46607096721440c/preview.png",
       "addedAt": "2026-12-27T00:09:56Z",
       "approvedAt": "2026-12-27T00:31:16Z"
+    },
+    {
+      "id": "suiveurtag.clawd",
+      "repo": "Suiveurtag/serpantinum-clawd",
+      "commit": "59842c83cfe7facf7cae3cb39c555af51da3f345",
+      "version": "1.0.0",
+      "name": "Clawd",
+      "description": "A small pixel creature that lives on your windows and reacts to your coding agents. Its chat, off by default, contacts ChatGPT or the API you choose",
+      "authors": [
+        "Suiveurtag"
+      ],
+      "icon": "󰚩",
+      "tags": [
+        "fun",
+        "pet",
+        "mascot",
+        "claude",
+        "codex",
+        "ai",
+        "pixel"
+      ],
+      "permissions": [
+        "compositor",
+        "media",
+        "audio",
+        "system",
+        "weather",
+        "notifications",
+        "network",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Suiveurtag/serpantinum-clawd",
+      "license": "MIT",
+      "contributes": [
+        "menuItems",
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/Suiveurtag/serpantinum-clawd/59842c83cfe7facf7cae3cb39c555af51da3f345/preview.png",
+      "addedAt": "2026-12-27T10:31:23Z",
+      "approvedAt": "2026-12-27T10:31:23Z"
     }
   ],
   "revoked": [
