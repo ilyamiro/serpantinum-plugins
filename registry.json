@@ -39,6 +39,32 @@
       "approvedAt": "2026-12-27T13:49:49Z"
     },
     {
+      "id": "chelovek231.garland",
+      "repo": "Chelovek231/serpantinum-garland",
+      "commit": "591a2b41c43fca41c83aac0d0c84cfac5b1afbcd",
+      "version": "1.0.0",
+      "name": "Garland",
+      "description": "A movable, resizable holiday garland with snow and swinging bulbs. Flashes on track change; bulbs go out as the battery drains and turn red from 80 °C (can be switched off).",
+      "authors": [
+        "Chelovek231"
+      ],
+      "icon": "󰌵",
+      "permissions": [
+        "media",
+        "system"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-garland/591a2b41c43fca41c83aac0d0c84cfac5b1afbcd/preview.png",
+      "addedAt": "2026-12-27T13:50:06Z",
+      "approvedAt": "2026-12-27T13:50:06Z"
+    },
+    {
       "id": "dantyro.quick-games",
       "repo": "Dantyro/serpantinum-quick-games",
       "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
