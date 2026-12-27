@@ -193,6 +193,34 @@
       "preview": "https://raw.githubusercontent.com/Suiveurtag/serpantinum-clawd/59842c83cfe7facf7cae3cb39c555af51da3f345/preview.png",
       "addedAt": "2026-12-27T10:31:23Z",
       "approvedAt": "2026-12-27T10:31:23Z"
+    },
+    {
+      "id": "vam.pinned-files",
+      "repo": "adrx-1/serpantinum-pinned-files",
+      "commit": "a6d912ee3cc4f38ca8b20b2cfdb0cf637203ce95",
+      "version": "0.7.3",
+      "name": "Pinned Files",
+      "description": "Add transparent, movable and resizable file previews to the desktop.",
+      "authors": [
+        "adrx-1"
+      ],
+      "icon": "󰈙",
+      "tags": [
+        "desktop",
+        "files",
+        "images",
+        "widgets"
+      ],
+      "api": 1,
+      "homepage": "https://github.com/adrx-1/serpantinum-pinned-files",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/adrx-1/serpantinum-pinned-files/a6d912ee3cc4f38ca8b20b2cfdb0cf637203ce95/preview.png",
+      "addedAt": "2026-12-27T12:57:03Z",
+      "approvedAt": "2026-12-27T12:57:03Z"
     }
   ],
   "revoked": [
