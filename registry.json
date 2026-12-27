@@ -26,6 +26,29 @@
       "approvedAt": "2026-12-26T23:56:07Z"
     },
     {
+      "id": "kleberzin245.checkbox-burst",
+      "repo": "kleberzin245-GIT/checkbox-burst",
+      "commit": "b4b61008827d9fbc0e68955fb8025d0b9e9efd3e",
+      "version": "0.3.0",
+      "name": "Checkbox Burst",
+      "description": "Click a box and watch more burst out of it",
+      "authors": [
+        "kleberzin245-GIT"
+      ],
+      "tags": [
+        "games",
+        "fun"
+      ],
+      "api": 1,
+      "contributes": [
+        "quickActions",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/kleberzin245-GIT/checkbox-burst/b4b61008827d9fbc0e68955fb8025d0b9e9efd3e/preview.png",
+      "addedAt": "2026-12-27T12:57:19Z",
+      "approvedAt": "2026-12-27T12:57:19Z"
+    },
+    {
       "id": "pzwt4cc.folder-widget",
       "repo": "pzwt4cc/FolderWidget",
       "commit": "a34e22cf473d18a0ecc6430983f2f091b0ac9783",
