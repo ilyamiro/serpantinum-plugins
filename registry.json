@@ -831,8 +831,8 @@
     {
       "id": "serpantinum.default-apps",
       "repo": "ilyamiro/serpantinum-default-apps",
-      "commit": "360715a8885b50e976dabd634cb4731079b4db25",
-      "version": "1.0.0",
+      "commit": "b22fc584e3cb0698c79ff8aa479deeda430c98b9",
+      "version": "1.0.1",
       "name": "Default apps",
       "description": "Choose which apps open your links, pictures, videos, music and other files. Adds a card to Settings → General.",
       "authors": [
@@ -856,9 +856,9 @@
       "contributes": [
         "settingsCards"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-default-apps/360715a8885b50e976dabd634cb4731079b4db25/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-default-apps/b22fc584e3cb0698c79ff8aa479deeda430c98b9/preview.png",
       "addedAt": "2026-12-28T23:38:11Z",
-      "approvedAt": "2026-12-28T23:38:11Z"
+      "approvedAt": "2026-12-28T23:52:57Z"
     },
     {
       "id": "serpantinum.dice",
