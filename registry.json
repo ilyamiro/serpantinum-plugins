@@ -345,6 +345,40 @@
       "approvedAt": "2026-12-27T21:44:52Z"
     },
     {
+      "id": "nathant.orbital-weather",
+      "repo": "Nathant16/serpantinum-orbital-weather",
+      "commit": "3c36ea5a6413021b695ce3685506ebd1d0ba2b20",
+      "version": "1.0.0",
+      "name": "Orbital weather",
+      "description": "Brings the orbital hourly weather ring back to the calendar dashboard while keeping the current weather panel.",
+      "authors": [
+        "Nathant"
+      ],
+      "icon": "󰖐",
+      "tags": [
+        "weather",
+        "calendar",
+        "dashboard",
+        "orbit",
+        "clock"
+      ],
+      "permissions": [
+        "weather",
+        "location"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Nathant16/serpantinum-orbital-weather",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-orbital-weather/3c36ea5a6413021b695ce3685506ebd1d0ba2b20/preview.png",
+      "addedAt": "2026-12-28T16:35:48Z",
+      "approvedAt": "2026-12-28T16:35:48Z"
+    },
+    {
       "id": "pzwt4cc.folder-widget",
       "repo": "pzwt4cc/FolderWidget",
       "commit": "a34e22cf473d18a0ecc6430983f2f091b0ac9783",
