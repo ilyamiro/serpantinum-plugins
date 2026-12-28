@@ -417,8 +417,8 @@
     {
       "id": "nathant.orbital-weather",
       "repo": "Nathant16/serpantinum-orbital-weather",
-      "commit": "3c36ea5a6413021b695ce3685506ebd1d0ba2b20",
-      "version": "1.0.0",
+      "commit": "35356962a9f66c3611a93ccfade2ffa716f9a119",
+      "version": "1.1.0",
       "name": "Orbital weather",
       "description": "Brings the orbital hourly weather ring back to the calendar dashboard while keeping the current weather panel.",
       "authors": [
@@ -444,9 +444,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-orbital-weather/3c36ea5a6413021b695ce3685506ebd1d0ba2b20/preview.png",
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-orbital-weather/35356962a9f66c3611a93ccfade2ffa716f9a119/preview.png",
       "addedAt": "2026-12-28T16:35:48Z",
-      "approvedAt": "2026-12-28T16:35:48Z"
+      "approvedAt": "2026-12-28T18:36:02Z"
     },
     {
       "id": "pzwt4cc.folder-widget",
