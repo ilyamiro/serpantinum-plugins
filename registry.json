@@ -489,10 +489,10 @@
     {
       "id": "mrquster.live-translate",
       "repo": "MrQuster/serpantinum-live-translate",
-      "commit": "f1e2f5161bd6138f3093afdb88575b13ab19e12c",
-      "version": "1.1.1",
+      "commit": "892e9e90b2bdd1545669601805616157af8850e3",
+      "version": "1.2.1",
       "name": "Live Translate",
-      "description": "Translate selected, copied or typed text paragraph by paragraph. Choose languages in the overlay. Supports Google Translate and MyMemory.",
+      "description": "Translate typed or pasted text and selected screen regions. Optional clipboard prefill.",
       "authors": [
         "MrQuster"
       ],
@@ -517,9 +517,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-live-translate/f1e2f5161bd6138f3093afdb88575b13ab19e12c/preview.png",
+      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-live-translate/892e9e90b2bdd1545669601805616157af8850e3/preview.png",
       "addedAt": "2026-12-27T15:21:22Z",
-      "approvedAt": "2026-12-27T21:44:52Z"
+      "approvedAt": "2026-12-28T22:18:15Z"
     },
     {
       "id": "nathant.fingerprints",
