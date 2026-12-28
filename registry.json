@@ -100,8 +100,8 @@
     {
       "id": "chelovek231.compositor-settings",
       "repo": "Chelovek231/serpantinum-compositor-settings",
-      "commit": "0f7ced216489afebdf0be7d7a33eee6c94ebe9a5",
-      "version": "1.0.0",
+      "commit": "180a87bfccefb3665d5d819e62c588c9581e1a43",
+      "version": "1.0.1",
       "name": "Compositor",
       "description": "Comprehensive settings for Hyprland, Niri, Sway, MangoWC and Umbriel. Runs python3 and edits the compositor config.",
       "authors": [
@@ -129,9 +129,9 @@
         "barModules",
         "popups"
       ],
-      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-compositor-settings/0f7ced216489afebdf0be7d7a33eee6c94ebe9a5/preview.png",
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-compositor-settings/180a87bfccefb3665d5d819e62c588c9581e1a43/preview.png",
       "addedAt": "2026-12-28T11:32:26Z",
-      "approvedAt": "2026-12-28T11:32:26Z"
+      "approvedAt": "2026-12-28T14:59:13Z"
     },
     {
       "id": "chelovek231.garland",
