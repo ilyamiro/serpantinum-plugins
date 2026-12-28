@@ -719,8 +719,8 @@
     {
       "id": "serpantinum.radio",
       "repo": "ilyamiro/serpantinum-radio",
-      "commit": "4fb90fa77fdcadda665595ffbfd0a3953b940edc",
-      "version": "1.0.3",
+      "commit": "b701e8495452caa7ca83d083d8af6953b9508455",
+      "version": "1.0.4",
       "name": "World radio",
       "description": "Radio stations from all over the world, with a dial to tune them. The station list comes from radio-browser.info",
       "authors": [
@@ -748,9 +748,9 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-radio/4fb90fa77fdcadda665595ffbfd0a3953b940edc/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-radio/b701e8495452caa7ca83d083d8af6953b9508455/preview.png",
       "addedAt": "2026-12-28T11:15:19Z",
-      "approvedAt": "2026-12-28T11:44:42Z"
+      "approvedAt": "2026-12-28T22:10:55Z"
     },
     {
       "id": "suiveurtag.clawd",
