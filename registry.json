@@ -136,6 +136,42 @@
       "approvedAt": "2026-12-27T13:49:49Z"
     },
     {
+      "id": "chelovek231.classic-weather",
+      "repo": "Chelovek231/serpantinum-classic-weather",
+      "commit": "00da2a531d6e64048aa8443f2c4d135426024ac6",
+      "version": "1.0.0",
+      "name": "Classic Weather",
+      "description": "Restores the classic orbital weather & calendar popup from older Serpantinum versions",
+      "authors": [
+        "Chelovek231"
+      ],
+      "icon": "󰖕",
+      "tags": [
+        "weather",
+        "calendar",
+        "clock",
+        "orbit",
+        "classic"
+      ],
+      "permissions": [
+        "weather",
+        "location"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Chelovek231/serpantinum-classic-weather",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "barModules",
+        "menuItems",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-classic-weather/00da2a531d6e64048aa8443f2c4d135426024ac6/preview.png",
+      "addedAt": "2026-12-28T20:55:54Z",
+      "approvedAt": "2026-12-28T20:55:54Z"
+    },
+    {
       "id": "chelovek231.compositor-settings",
       "repo": "Chelovek231/serpantinum-compositor-settings",
       "commit": "180a87bfccefb3665d5d819e62c588c9581e1a43",
