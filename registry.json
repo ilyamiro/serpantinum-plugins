@@ -265,41 +265,6 @@
       "approvedAt": "2026-12-28T22:17:17Z"
     },
     {
-      "id": "chelovek231.wave-lyrics",
-      "repo": "Chelovek231/serpantinum-wave-lyrics",
-      "commit": "4f97a6b17804292b75cf686b95632d5d2b4a5da6",
-      "version": "1.0.0",
-      "name": "Wave Lyrics",
-      "description": "Native music popup with spring-animated word-synced lyrics from Qobuzify, AMLL, NetEase, lrc.red, LRCLIB, and local TTML/LRC files.",
-      "authors": [
-        "Chelovek231"
-      ],
-      "icon": "󰝚",
-      "tags": [
-        "music",
-        "lyrics",
-        "karaoke",
-        "media"
-      ],
-      "permissions": [
-        "media",
-        "network",
-        "exec"
-      ],
-      "api": 1,
-      "serpantinum": ">=2.8.0",
-      "homepage": "https://github.com/Chelovek231/serpantinum-wave-lyrics",
-      "license": "AGPL-3.0-or-later",
-      "contributes": [
-        "barModules",
-        "popups",
-        "settings"
-      ],
-      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-wave-lyrics/4f97a6b17804292b75cf686b95632d5d2b4a5da6/preview.png",
-      "addedAt": "2026-12-28T22:17:47Z",
-      "approvedAt": "2026-12-28T22:17:47Z"
-    },
-    {
       "id": "dantyro.quick-games",
       "repo": "Dantyro/serpantinum-quick-games",
       "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
@@ -965,6 +930,12 @@
       "commit": null,
       "reason": "Only a test",
       "at": "2026-12-26T20:05:45Z"
+    },
+    {
+      "id": "chelovek231.wave-lyrics",
+      "commit": "4f97a6b17804292b75cf686b95632d5d2b4a5da6",
+      "reason": "Searches for the lyrics again and again while a song buffers in the browser. It comes back when this is fixed.",
+      "at": "2026-12-28T22:32:50Z"
     }
   ]
 }
