@@ -722,6 +722,40 @@
       "approvedAt": "2026-12-26T21:08:02Z"
     },
     {
+      "id": "serpantinum.cursors",
+      "repo": "ilyamiro/serpantinum-cursors",
+      "commit": "11cf3b9340236bbc7ed27915bd3cece52378c53f",
+      "version": "1.0.0",
+      "name": "Cursors",
+      "description": "Change the mouse cursor: designs that follow the shell's colors, the best themes, an online store, and your own files",
+      "authors": [
+        "ilyamiro"
+      ],
+      "icon": "󰇀",
+      "tags": [
+        "cursor",
+        "cursors",
+        "mouse",
+        "pointer",
+        "theme"
+      ],
+      "permissions": [
+        "exec",
+        "network"
+      ],
+      "api": 1,
+      "homepage": "https://github.com/ilyamiro/serpantinum-cursors",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "menuItems",
+        "popups"
+      ],
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-cursors/11cf3b9340236bbc7ed27915bd3cece52378c53f/preview.png",
+      "addedAt": "2026-12-28T22:25:37Z",
+      "approvedAt": "2026-12-28T22:25:37Z"
+    },
+    {
       "id": "serpantinum.dice",
       "repo": "ilyamiro/serpantinum-dice",
       "commit": "dbd923a4d07ac64a6b31208dc3cf38ec3efbf0b8",
