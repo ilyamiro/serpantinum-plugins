@@ -28,8 +28,8 @@
     {
       "id": "bjork133.compositor-settings",
       "repo": "Bjork133/serpantinum-compositor-settings",
-      "commit": "fe2bd3907b73757e0dfcd52f3c44f2683faef663",
-      "version": "1.1.2",
+      "commit": "e00da51776ac118f166841856d5f188080dfa3c8",
+      "version": "1.1.3",
       "name": "Compositor+",
       "description": "Comprehensive settings for Hyprland, Niri, Sway, MangoWC and Umbriel. Runs python3 and edits the compositor config. Fork with shell opacity and blur support.",
       "authors": [
@@ -59,9 +59,9 @@
         "popups",
         "settingsTabs"
       ],
-      "preview": "https://raw.githubusercontent.com/Bjork133/serpantinum-compositor-settings/fe2bd3907b73757e0dfcd52f3c44f2683faef663/preview.png",
+      "preview": "https://raw.githubusercontent.com/Bjork133/serpantinum-compositor-settings/e00da51776ac118f166841856d5f188080dfa3c8/preview.png",
       "addedAt": "2026-12-28T17:48:55Z",
-      "approvedAt": "2026-12-28T19:06:11Z"
+      "approvedAt": "2026-12-28T20:56:22Z"
     },
     {
       "id": "blueberry.ambient",
