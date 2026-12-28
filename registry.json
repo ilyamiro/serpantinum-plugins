@@ -286,8 +286,8 @@
     {
       "id": "eclipsefatima.wireless-battery",
       "repo": "eclipseFATIMA/serpantinum-wireless-battery",
-      "commit": "8035d714ca2b1442db6ebd53efe9f5ec3ad62d95",
-      "version": "1.1.0",
+      "commit": "db9b44e28ba9bf12432d35d3c4ee14ec6bcc99e7",
+      "version": "1.2.0",
       "name": "Wireless devices battery",
       "description": "Shows battery levels of Bluetooth and wireless devices (headphones, mice, keyboards, controllers) in the bar, popup, and desktop widget.",
       "authors": [
@@ -319,9 +319,9 @@
         "settings",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-wireless-battery/8035d714ca2b1442db6ebd53efe9f5ec3ad62d95/preview.png",
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-wireless-battery/db9b44e28ba9bf12432d35d3c4ee14ec6bcc99e7/preview.png",
       "addedAt": "2026-12-27T17:22:50Z",
-      "approvedAt": "2026-12-28T15:40:18Z"
+      "approvedAt": "2026-12-28T18:39:19Z"
     },
     {
       "id": "kleberzin245.checkbox-burst",
