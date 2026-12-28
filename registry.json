@@ -234,6 +234,37 @@
       "approvedAt": "2026-12-27T13:50:06Z"
     },
     {
+      "id": "chelovek231.launcher-motion",
+      "repo": "Chelovek231/serpantinum-launcher-motion",
+      "commit": "fbd1395049d1623e6fc68ec23c881446d23da150",
+      "version": "1.0.0",
+      "name": "Launcher Motion",
+      "description": "Adds smooth, soft spring-like leaping animations when apps rearrange during search in the main launcher.",
+      "authors": [
+        "Chelovek231"
+      ],
+      "icon": "󰠠",
+      "tags": [
+        "launcher",
+        "animation",
+        "search",
+        "motion"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Chelovek231/serpantinum-launcher-motion",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-launcher-motion/fbd1395049d1623e6fc68ec23c881446d23da150/preview.png",
+      "addedAt": "2026-12-28T22:17:17Z",
+      "approvedAt": "2026-12-28T22:17:17Z"
+    },
+    {
       "id": "dantyro.quick-games",
       "repo": "Dantyro/serpantinum-quick-games",
       "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
