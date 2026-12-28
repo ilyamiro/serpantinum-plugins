@@ -893,10 +893,10 @@
     {
       "id": "yeppy-max.ascii-gif",
       "repo": "Yeppy-max/serpantinum-ascii-gif",
-      "commit": "0a032c0e600193815165df8c82c9ac1ef4ec80c9",
-      "version": "1.0.0",
+      "commit": "6075ef214a857de699120031dbcc5b4632bca5c2",
+      "version": "1.1.0",
       "name": "ASCII GIF",
-      "description": "Turns any GIF or video into a GIF drawn with text characters and plays it on the desktop. Needs python3 and ffmpeg.",
+      "description": "Turns any GIF or video into a GIF drawn with text characters or dots and plays it on the desktop. Needs python3 and ffmpeg.",
       "authors": [
         "Yeppy-max"
       ],
@@ -908,7 +908,8 @@
         "widget"
       ],
       "permissions": [
-        "exec"
+        "exec",
+        "media"
       ],
       "api": 1,
       "serpantinum": ">=2.8.0",
@@ -919,9 +920,9 @@
         "widgets",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-ascii-gif/0a032c0e600193815165df8c82c9ac1ef4ec80c9/preview.png",
+      "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-ascii-gif/6075ef214a857de699120031dbcc5b4632bca5c2/preview.png",
       "addedAt": "2026-12-28T20:56:07Z",
-      "approvedAt": "2026-12-28T20:56:07Z"
+      "approvedAt": "2026-12-28T22:24:24Z"
     }
   ],
   "revoked": [
