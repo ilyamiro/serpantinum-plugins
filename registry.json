@@ -452,6 +452,37 @@
       "approvedAt": "2026-12-28T20:55:07Z"
     },
     {
+      "id": "nathant.idle-order",
+      "repo": "Nathant16/serpantinum-idle-order",
+      "commit": "64f279b2b23f595e96b7eb2ffdf310cc664fba53",
+      "version": "1.0.0",
+      "name": "Idle action order",
+      "description": "Reorder the idle actions to Lock Session, Dim Screen, Display Off (DPMS), System Suspend, in the settings list and in the runtime pipeline.",
+      "authors": [
+        "Nathant"
+      ],
+      "icon": "󰒲",
+      "tags": [
+        "idle",
+        "lock",
+        "dim",
+        "dpms",
+        "suspend",
+        "power"
+      ],
+      "permissions": [
+        "shell-settings"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Nathant16/serpantinum-idle-order",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [],
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-idle-order/64f279b2b23f595e96b7eb2ffdf310cc664fba53/preview.png",
+      "addedAt": "2026-12-28T20:55:41Z",
+      "approvedAt": "2026-12-28T20:55:41Z"
+    },
+    {
       "id": "nathant.orbital-weather",
       "repo": "Nathant16/serpantinum-orbital-weather",
       "commit": "aa9c17c538ba6548ee5d603f05ea4c002263ef05",
