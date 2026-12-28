@@ -352,6 +352,45 @@
       "approvedAt": "2026-12-28T15:40:03Z"
     },
     {
+      "id": "eclipsefatima.vpn-hub",
+      "repo": "eclipseFATIMA/serpantinum-vpn-hub",
+      "commit": "be1ab34cbbc8de53817acf80fb85e4c31daae472",
+      "version": "1.0.0",
+      "name": "VPN hub",
+      "description": "Unified VPN toggle and live monitor for WireGuard, NetworkManager, Tailscale, Mullvad, OpenVPN, and sing-box",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰦝",
+      "tags": [
+        "vpn",
+        "wireguard",
+        "networkmanager",
+        "tailscale",
+        "mullvad",
+        "openvpn",
+        "sing-box",
+        "network",
+        "privacy",
+        "bar"
+      ],
+      "permissions": [
+        "exec",
+        "network"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-vpn-hub/be1ab34cbbc8de53817acf80fb85e4c31daae472/preview.png",
+      "addedAt": "2026-12-28T22:51:31Z",
+      "approvedAt": "2026-12-28T22:51:31Z"
+    },
+    {
       "id": "eclipsefatima.wireless-battery",
       "repo": "eclipseFATIMA/serpantinum-wireless-battery",
       "commit": "db9b44e28ba9bf12432d35d3c4ee14ec6bcc99e7",
