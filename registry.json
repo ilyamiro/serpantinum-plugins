@@ -212,6 +212,41 @@
       "approvedAt": "2026-12-27T23:33:22Z"
     },
     {
+      "id": "eclipsefatima.privacy-controls",
+      "repo": "eclipseFATIMA/serpantinum-privacy-controls",
+      "commit": "1c318bc86f36553eec307c34a9839642f0037341",
+      "version": "1.0.0",
+      "name": "Privacy controls",
+      "description": "Always-ready microphone and camera mute buttons on the top bar, plus live indicators and a popup to inspect apps and mute specific programs.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰍬",
+      "tags": [
+        "privacy",
+        "microphone",
+        "camera",
+        "screencast",
+        "recording",
+        "mute",
+        "bar"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-privacy-controls/1c318bc86f36553eec307c34a9839642f0037341/preview.png",
+      "addedAt": "2026-12-28T15:40:03Z",
+      "approvedAt": "2026-12-28T15:40:03Z"
+    },
+    {
       "id": "eclipsefatima.wireless-battery",
       "repo": "eclipseFATIMA/serpantinum-wireless-battery",
       "commit": "0075c6f4ca8da95746de7735cb0c3bfb7ee764a3",
