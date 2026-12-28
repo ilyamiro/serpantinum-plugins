@@ -384,8 +384,8 @@
     {
       "id": "nathant.fingerprints",
       "repo": "Nathant16/serpantinum-fingerprints",
-      "commit": "64fa8520e689b99dbc22fecc9c37c59aa79dd340",
-      "version": "1.0.0",
+      "commit": "d3daf6518d1b82d686839c8bb745e4253c8ef1de",
+      "version": "1.1.0",
       "name": "Fingerprints",
       "description": "Manage fingerprint authentication and enrolled fingers in a Settings tab: toggle fingerprint login, enroll new fingers with live scan progress and delete saved ones.",
       "authors": [
@@ -410,9 +410,9 @@
       "contributes": [
         "settingsTabs"
       ],
-      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-fingerprints/64fa8520e689b99dbc22fecc9c37c59aa79dd340/preview.png",
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-fingerprints/d3daf6518d1b82d686839c8bb745e4253c8ef1de/preview.png",
       "addedAt": "2026-12-28T17:25:20Z",
-      "approvedAt": "2026-12-28T17:25:20Z"
+      "approvedAt": "2026-12-28T18:36:24Z"
     },
     {
       "id": "nathant.orbital-weather",
