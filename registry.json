@@ -1594,6 +1594,42 @@
       "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-boa/5d84b36743952a9bb4577900bbb1ccb87fccbf3b/preview.png",
       "addedAt": "2026-12-29T11:54:47Z",
       "approvedAt": "2026-12-29T11:54:47Z"
+    },
+    {
+      "id": "yeppy-max.depth",
+      "repo": "Yeppy-max/serpantinum-depth",
+      "commit": "eb4f2e3901de3f9e9729b212edecb817597d98d8",
+      "version": "1.1.0",
+      "name": "Depth",
+      "description": "Desktop widgets pass behind what is near in the wallpaper. The depth is worked out on your computer by an AI model, which you download once from Hugging Face (99 MB). Needs python3 with numpy, onnxruntime and pillow.",
+      "authors": [
+        "Yeppy-max"
+      ],
+      "icon": "󰌨",
+      "tags": [
+        "wallpaper",
+        "widgets",
+        "depth",
+        "ai"
+      ],
+      "permissions": [
+        "exec",
+        "network",
+        "wallpaper"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.1",
+      "homepage": "https://github.com/Yeppy-max/serpantinum-depth",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "settings",
+        "settingsTabs",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-depth/eb4f2e3901de3f9e9729b212edecb817597d98d8/preview.png",
+      "addedAt": "2026-12-29T21:35:48Z",
+      "approvedAt": "2026-12-29T21:35:48Z"
     }
   ],
   "revoked": [
