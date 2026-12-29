@@ -305,8 +305,8 @@
     {
       "id": "chelovek231.classic-weather",
       "repo": "Chelovek231/serpantinum-classic-weather",
-      "commit": "00da2a531d6e64048aa8443f2c4d135426024ac6",
-      "version": "1.0.0",
+      "commit": "7672f5d6b828778d0ad14bb019bb444a44f52d28",
+      "version": "1.0.1",
       "name": "Classic Weather",
       "description": "Restores the classic orbital weather & calendar popup from older Serpantinum versions",
       "authors": [
@@ -334,9 +334,9 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-classic-weather/00da2a531d6e64048aa8443f2c4d135426024ac6/preview.png",
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-classic-weather/7672f5d6b828778d0ad14bb019bb444a44f52d28/preview.png",
       "addedAt": "2026-12-28T20:55:54Z",
-      "approvedAt": "2026-12-28T20:55:54Z"
+      "approvedAt": "2026-12-29T23:26:36Z"
     },
     {
       "id": "chelovek231.compositor-settings",
