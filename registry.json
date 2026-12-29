@@ -416,8 +416,8 @@
     {
       "id": "eclipsefatima.fastfetch-widget",
       "repo": "eclipseFATIMA/serpantinum-fastfetch-widget",
-      "commit": "b332c77da404064f3f748026e8234a88984bf137",
-      "version": "1.0.0",
+      "commit": "59c25cc1cd65c6f71609d37fbf603cf922ff2eb0",
+      "version": "1.0.1",
       "name": "Fastfetch",
       "description": "Desktop widget showing your live fastfetch output with ANSI colors matched to your theme",
       "authors": [
@@ -443,9 +443,9 @@
         "settings",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-fastfetch-widget/b332c77da404064f3f748026e8234a88984bf137/preview.png",
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-fastfetch-widget/59c25cc1cd65c6f71609d37fbf603cf922ff2eb0/preview.png",
       "addedAt": "2026-12-28T22:51:46Z",
-      "approvedAt": "2026-12-28T22:51:46Z"
+      "approvedAt": "2026-12-29T10:31:13Z"
     },
     {
       "id": "eclipsefatima.privacy-controls",
