@@ -64,6 +64,42 @@
       "approvedAt": "2026-12-28T22:18:31Z"
     },
     {
+      "id": "bjork133.filee",
+      "repo": "Bjork133/filee",
+      "commit": "6ed119f3ee7ce3eb4516a14a946b327d93596e62",
+      "version": "0.3.0",
+      "name": "Filee",
+      "description": "Convert files offline from a format ring opened for the selection in your file manager. Uses ImageMagick, FFmpeg, LibreOffice and poppler already on your computer.",
+      "authors": [
+        "Bjork133"
+      ],
+      "icon": "󰈔",
+      "tags": [
+        "file",
+        "converter",
+        "convert",
+        "image",
+        "video",
+        "audio",
+        "pdf",
+        "offline"
+      ],
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.1",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/Bjork133/filee/6ed119f3ee7ce3eb4516a14a946b327d93596e62/preview.jpg",
+      "addedAt": "2026-12-29T13:44:49Z",
+      "approvedAt": "2026-12-29T13:44:49Z"
+    },
+    {
       "id": "bjork133.terminal-ascii",
       "repo": "Bjork133/terminal-ascii",
       "commit": "df28da49af2cb1ec71d2a5b528756940e399c195",
