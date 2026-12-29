@@ -562,6 +562,33 @@
       "approvedAt": "2026-12-29T13:20:03Z"
     },
     {
+      "id": "eclipsefatima.ytdlp-downloader",
+      "repo": "eclipseFATIMA/serpantinum-ytdlp-downloader",
+      "commit": "b0471e9af5aed4fc20c30a0109d32d22b52c2112",
+      "version": "1.0.0",
+      "name": "Media downloader",
+      "description": "Detect YouTube, TikTok, X, Twitch, and Instagram links in your clipboard and download video or audio in one click with yt-dlp.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰇚",
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "launcher",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-ytdlp-downloader/b0471e9af5aed4fc20c30a0109d32d22b52c2112/preview.png",
+      "addedAt": "2026-12-29T13:44:17Z",
+      "approvedAt": "2026-12-29T13:44:17Z"
+    },
+    {
       "id": "kleberzin245.checkbox-burst",
       "repo": "kleberzin245-GIT/checkbox-burst",
       "commit": "b4b61008827d9fbc0e68955fb8025d0b9e9efd3e",
