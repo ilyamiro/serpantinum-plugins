@@ -749,6 +749,37 @@
       "approvedAt": "2026-12-29T13:44:17Z"
     },
     {
+      "id": "ignatiliya.widget-eraser",
+      "repo": "ignatiliya1/serpantinum-widget-eraser",
+      "commit": "c6e6bf0ed06be381c49f6e0f0cbb5bd66941a126",
+      "version": "1.0.0",
+      "name": "Widget eraser",
+      "description": "Erase parts of any desktop widget with a brush, or let auto put the wallpaper's character in front of it",
+      "authors": [
+        "ignatiliya"
+      ],
+      "icon": "󰇾",
+      "tags": [
+        "widgets",
+        "eraser",
+        "wallpaper",
+        "depth"
+      ],
+      "permissions": [
+        "exec",
+        "network",
+        "wallpaper"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.2",
+      "homepage": "https://github.com/ignatiliya1/serpantinum-widget-eraser",
+      "license": "MIT",
+      "contributes": [],
+      "preview": "https://raw.githubusercontent.com/ignatiliya1/serpantinum-widget-eraser/c6e6bf0ed06be381c49f6e0f0cbb5bd66941a126/preview.png",
+      "addedAt": "2026-12-29T21:35:19Z",
+      "approvedAt": "2026-12-29T21:35:19Z"
+    },
+    {
       "id": "kleberzin245.checkbox-burst",
       "repo": "kleberzin245-GIT/checkbox-burst",
       "commit": "b4b61008827d9fbc0e68955fb8025d0b9e9efd3e",
