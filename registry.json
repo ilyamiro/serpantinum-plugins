@@ -1044,6 +1044,33 @@
       "approvedAt": "2026-12-28T22:26:02Z"
     },
     {
+      "id": "spectra142.sticky-notes",
+      "repo": "spectra142/sticky-notes",
+      "commit": "d2df5b224e33623e5275b5d3083783983b71af0f",
+      "version": "1.0.0",
+      "name": "Sticky notes",
+      "description": "A pad of sticky notes on the desktop. Type on a sheet, then peel it off from any side or corner.",
+      "authors": [
+        "spectra142"
+      ],
+      "icon": "󰎞",
+      "tags": [
+        "notes",
+        "sticky-notes",
+        "desktop",
+        "productivity"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/spectra142/sticky-notes/d2df5b224e33623e5275b5d3083783983b71af0f/preview.png",
+      "addedAt": "2026-12-29T11:55:02Z",
+      "approvedAt": "2026-12-29T11:55:02Z"
+    },
+    {
       "id": "suiveurtag.clawd",
       "repo": "Suiveurtag/serpantinum-clawd",
       "commit": "59842c83cfe7facf7cae3cb39c555af51da3f345",
