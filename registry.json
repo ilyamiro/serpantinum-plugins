@@ -1668,10 +1668,10 @@
     {
       "id": "yeppy-max.boa",
       "repo": "Yeppy-max/serpantinum-boa",
-      "commit": "5d84b36743952a9bb4577900bbb1ccb87fccbf3b",
-      "version": "1.5.0",
+      "commit": "04aaf36fb096bf95d96153a451cb6013bba59491",
+      "version": "2.0.0",
       "name": "Boa",
-      "description": "Another app launcher, with thirty-five themes, six of them in 3D. Some work like the menus of the desktops you know, others choose apps in their own way: a constellation, a metro map, a globe, a tumbling cube. Change them or make your own, and put a button with your own logo in the bar or the dock.",
+      "description": "Another app launcher, with forty-eight themes, eight of them in 3D. Some work like the menus of the desktops you know, others choose apps in their own way: a constellation, a metro map, an aquarium, a lava lamp, a tumbling cube. Change them or make your own, and put a button with your own logo in the bar or the dock.",
       "authors": [
         "Yeppy-max"
       ],
@@ -1696,9 +1696,9 @@
         "settingsTabs",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-boa/5d84b36743952a9bb4577900bbb1ccb87fccbf3b/preview.png",
+      "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-boa/04aaf36fb096bf95d96153a451cb6013bba59491/preview.png",
       "addedAt": "2026-12-29T11:54:47Z",
-      "approvedAt": "2026-12-29T11:54:47Z"
+      "approvedAt": "2026-12-29T23:27:21Z"
     },
     {
       "id": "yeppy-max.depth",
