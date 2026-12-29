@@ -467,6 +467,42 @@
       "approvedAt": "2026-12-29T19:43:34Z"
     },
     {
+      "id": "chelovek231.window-deck",
+      "repo": "Chelovek231/serpantinum-window-deck",
+      "commit": "28a4181ff9c1d9cbf805e36421a6e0ef4f61e62a",
+      "version": "1.0.0",
+      "name": "Window Deck",
+      "description": "Mission control, window inspector, live workspace mini-map, and quick window controls for Hyprland, Niri, Sway, and other Wayland compositors.",
+      "authors": [
+        "Chelovek231"
+      ],
+      "icon": "󱂬",
+      "tags": [
+        "windows",
+        "compositor",
+        "workspace",
+        "productivity",
+        "hyprland"
+      ],
+      "permissions": [
+        "compositor",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/Chelovek231/serpantinum-window-deck",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-window-deck/28a4181ff9c1d9cbf805e36421a6e0ef4f61e62a/preview.png",
+      "addedAt": "2026-12-29T21:37:22Z",
+      "approvedAt": "2026-12-29T21:37:22Z"
+    },
+    {
       "id": "dantyro.quick-games",
       "repo": "Dantyro/serpantinum-quick-games",
       "commit": "da0029a2efb0c1d9d1ac64b930bf2b9dcc2a631b",
