@@ -1267,8 +1267,8 @@
     {
       "id": "serpantinum.cursors",
       "repo": "ilyamiro/serpantinum-cursors",
-      "commit": "11cf3b9340236bbc7ed27915bd3cece52378c53f",
-      "version": "1.0.0",
+      "commit": "fe08f8c6514e1a79a7edffa52c770c88afb09f65",
+      "version": "1.0.1",
       "name": "Cursors",
       "description": "Change the mouse cursor: designs that follow the shell's colors, the best themes, an online store, and your own files",
       "authors": [
@@ -1294,9 +1294,9 @@
         "menuItems",
         "popups"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-cursors/11cf3b9340236bbc7ed27915bd3cece52378c53f/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-cursors/fe08f8c6514e1a79a7edffa52c770c88afb09f65/preview.png",
       "addedAt": "2026-12-28T22:25:37Z",
-      "approvedAt": "2026-12-28T22:25:37Z"
+      "approvedAt": "2026-12-29T22:44:23Z"
     },
     {
       "id": "serpantinum.default-apps",
