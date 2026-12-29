@@ -1467,6 +1467,36 @@
       "approvedAt": "2026-12-28T22:26:02Z"
     },
     {
+      "id": "serpantinum.wifi-adapters",
+      "repo": "ilyamiro/serpantinum-wifi-adapters",
+      "commit": "eff5cbe0cd36428f0ebd26b468bf075ac42550c9",
+      "version": "1.0.0",
+      "name": "Wi-Fi adapters",
+      "description": "Use a USB Wi-Fi adapter next to the built-in one. Adds a switch to the Wi-Fi tab of the network popup.",
+      "authors": [
+        "ilyamiro"
+      ],
+      "icon": "󱚻",
+      "tags": [
+        "wifi",
+        "network",
+        "usb",
+        "adapter",
+        "dongle"
+      ],
+      "permissions": [
+        "network"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/ilyamiro/serpantinum-wifi-adapters",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [],
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-wifi-adapters/eff5cbe0cd36428f0ebd26b468bf075ac42550c9/preview.png",
+      "addedAt": "2026-12-29T22:40:36Z",
+      "approvedAt": "2026-12-29T22:40:36Z"
+    },
+    {
       "id": "spectra142.sticky-notes",
       "repo": "spectra142/sticky-notes",
       "commit": "d2df5b224e33623e5275b5d3083783983b71af0f",
