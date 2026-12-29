@@ -1184,8 +1184,8 @@
     {
       "id": "serpantinum.google-calendar",
       "repo": "ilyamiro/serpantinum-google-calendar",
-      "commit": "078601c98555ccbc47af8abe375a7a269b41a9ef",
-      "version": "1.0.0",
+      "commit": "905dcb70d4d60932d543f12367cc90f1ff57655f",
+      "version": "1.0.1",
       "name": "Google Calendar",
       "description": "Your Google Calendar in a large window, in the bar, and in the calendar popup",
       "authors": [
@@ -1215,9 +1215,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-google-calendar/078601c98555ccbc47af8abe375a7a269b41a9ef/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-google-calendar/905dcb70d4d60932d543f12367cc90f1ff57655f/preview.png",
       "addedAt": "2026-12-29T15:58:39Z",
-      "approvedAt": "2026-12-29T15:58:39Z"
+      "approvedAt": "2026-12-29T16:02:03Z"
     },
     {
       "id": "serpantinum.phone-connect",
