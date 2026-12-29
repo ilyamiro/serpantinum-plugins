@@ -395,8 +395,8 @@
     {
       "id": "chelovek231.wave-lyrics",
       "repo": "Chelovek231/serpantinum-wave-lyrics",
-      "commit": "32e52116955a2090a631205ed84fadb671728aec",
-      "version": "1.0.1",
+      "commit": "8018ea643e4b36947b87afd48790bdd21ebeeab5",
+      "version": "1.0.2",
       "name": "Wave Lyrics",
       "description": "Native music popup with spring-animated word-synced lyrics from Qobuzify, AMLL, NetEase, lrc.red, LRCLIB, and local TTML/LRC files.",
       "authors": [
@@ -423,9 +423,9 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-wave-lyrics/32e52116955a2090a631205ed84fadb671728aec/preview.png",
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-wave-lyrics/8018ea643e4b36947b87afd48790bdd21ebeeab5/preview.png",
       "addedAt": "2026-12-28T23:13:24Z",
-      "approvedAt": "2026-12-29T13:19:32Z"
+      "approvedAt": "2026-12-29T19:43:34Z"
     },
     {
       "id": "dantyro.quick-games",
