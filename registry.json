@@ -450,8 +450,8 @@
     {
       "id": "eclipsefatima.privacy-controls",
       "repo": "eclipseFATIMA/serpantinum-privacy-controls",
-      "commit": "1c318bc86f36553eec307c34a9839642f0037341",
-      "version": "1.0.0",
+      "commit": "44e0312897b444f72c40a3ae77160ca1947e394f",
+      "version": "1.0.1",
       "name": "Privacy controls",
       "description": "Always-ready microphone and camera mute buttons on the top bar, plus live indicators and a popup to inspect apps and mute specific programs.",
       "authors": [
@@ -478,9 +478,9 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-privacy-controls/1c318bc86f36553eec307c34a9839642f0037341/preview.png",
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-privacy-controls/44e0312897b444f72c40a3ae77160ca1947e394f/preview.png",
       "addedAt": "2026-12-28T15:40:03Z",
-      "approvedAt": "2026-12-28T15:40:03Z"
+      "approvedAt": "2026-12-29T13:19:47Z"
     },
     {
       "id": "eclipsefatima.vpn-hub",
