@@ -1090,6 +1090,43 @@
       "approvedAt": "2026-12-28T20:55:23Z"
     },
     {
+      "id": "nathant.tunsplitter",
+      "repo": "Nathant16/serpantinum-tunsplitter",
+      "commit": "1eb88d9c69883d4dcf9edfdf8ac12681c86d192d",
+      "version": "0.1.0",
+      "name": "TunSplitter",
+      "description": "sing-box VPN and selective proxy for your own VLESS/Hysteria2 VPN subscription, with auto-select, filters and an iplist.opencck.org IP selector.",
+      "authors": [
+        "Nathant"
+      ],
+      "icon": "󰖂",
+      "tags": [
+        "vpn",
+        "proxy",
+        "sing-box",
+        "vless",
+        "hysteria2",
+        "network",
+        "settings"
+      ],
+      "permissions": [
+        "exec",
+        "network"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/Nathant16/serpantinum-tunsplitter",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settingsTabs"
+      ],
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-tunsplitter/1eb88d9c69883d4dcf9edfdf8ac12681c86d192d/preview.png",
+      "addedAt": "2026-12-29T21:36:04Z",
+      "approvedAt": "2026-12-29T21:36:04Z"
+    },
+    {
       "id": "pzwt4cc.folder-widget",
       "repo": "pzwt4cc/FolderWidget",
       "commit": "a34e22cf473d18a0ecc6430983f2f091b0ac9783",
