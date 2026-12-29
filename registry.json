@@ -480,6 +480,39 @@
       "approvedAt": "2026-12-27T23:33:22Z"
     },
     {
+      "id": "ddewar.hex-dictation",
+      "repo": "ddewar/serpantinum-hex-dictation",
+      "commit": "656811704650bf681edfe988171d099f9983f685",
+      "version": "1.0.1",
+      "name": "Hex Dictation",
+      "description": "A bar mic that moves with your voice while Hex records. Needs Hex, cava and a keybind.",
+      "authors": [
+        "ddewar"
+      ],
+      "icon": "󰍬",
+      "tags": [
+        "voice",
+        "dictation",
+        "speech to text",
+        "hex",
+        "microphone"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/ddewar/serpantinum-hex-dictation",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/ddewar/serpantinum-hex-dictation/656811704650bf681edfe988171d099f9983f685/preview.png",
+      "addedAt": "2026-12-29T21:35:05Z",
+      "approvedAt": "2026-12-29T21:35:05Z"
+    },
+    {
       "id": "ddewar.nvidia-gpu",
       "repo": "ddewar/serpantinum-nvidia-gpu",
       "commit": "952adc2c1693388959f675bc21a7921cccc67cb7",
