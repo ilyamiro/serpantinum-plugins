@@ -727,8 +727,8 @@
     {
       "id": "mrquster.dynamic-island",
       "repo": "MrQuster/serpantinum-dynamic-island",
-      "commit": "2dc628520c6e2bc063b293d6b0703078b84ff31d",
-      "version": "0.3.3",
+      "commit": "4a5a9ed573c2b0b246ec873f281fb54d77f79bc0",
+      "version": "0.3.4",
       "name": "Dynamic Island",
       "description": "Media, AI chat, agent activity and a drop shelf above your windows.",
       "authors": [
@@ -753,13 +753,14 @@
       "serpantinum": ">=2.8.0",
       "license": "MIT",
       "contributes": [
+        "barModules",
         "menuItems",
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-dynamic-island/2dc628520c6e2bc063b293d6b0703078b84ff31d/preview.png",
+      "preview": "https://raw.githubusercontent.com/MrQuster/serpantinum-dynamic-island/4a5a9ed573c2b0b246ec873f281fb54d77f79bc0/preview.png",
       "addedAt": "2026-12-28T18:36:42Z",
-      "approvedAt": "2026-12-29T11:55:18Z"
+      "approvedAt": "2026-12-29T13:53:24Z"
     },
     {
       "id": "mrquster.live-translate",
