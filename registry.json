@@ -482,8 +482,8 @@
     {
       "id": "ddewar.nvidia-gpu",
       "repo": "ddewar/serpantinum-nvidia-gpu",
-      "commit": "ee29b9fbecf9520384d0be464ef4fe268e002aac",
-      "version": "1.0.1",
+      "commit": "952adc2c1693388959f675bc21a7921cccc67cb7",
+      "version": "1.0.2",
       "name": "NVIDIA GPU",
       "description": "GPU gauge for the bar, with an optional power limit toggle. Needs nvidia-smi.",
       "authors": [
@@ -507,9 +507,9 @@
         "barModules",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/ddewar/serpantinum-nvidia-gpu/ee29b9fbecf9520384d0be464ef4fe268e002aac/preview.png",
+      "preview": "https://raw.githubusercontent.com/ddewar/serpantinum-nvidia-gpu/952adc2c1693388959f675bc21a7921cccc67cb7/preview.png",
       "addedAt": "2026-12-29T10:24:08Z",
-      "approvedAt": "2026-12-29T10:24:08Z"
+      "approvedAt": "2026-12-29T19:43:19Z"
     },
     {
       "id": "eclipsefatima.fastfetch-widget",
