@@ -585,6 +585,29 @@
       "approvedAt": "2026-12-27T12:57:19Z"
     },
     {
+      "id": "lumkmoo.usbtool",
+      "repo": "lumkmoo/serpantinum-usbtool",
+      "commit": "6d30bc1d99e789057dbdb04e77c4e5bae5902987",
+      "version": "1.0.1",
+      "name": "USB Tool",
+      "description": "Mount, eject, format and flash USB drives",
+      "authors": [
+        "lumkmoo"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "quickActions"
+      ],
+      "preview": "https://raw.githubusercontent.com/lumkmoo/serpantinum-usbtool/6d30bc1d99e789057dbdb04e77c4e5bae5902987/preview.png",
+      "addedAt": "2026-12-29T10:24:36Z",
+      "approvedAt": "2026-12-29T10:24:36Z"
+    },
+    {
       "id": "mrquster.dynamic-island",
       "repo": "MrQuster/serpantinum-dynamic-island",
       "commit": "53acedc2d914b33fe7c2f2a5f03c88afc050a3f8",
