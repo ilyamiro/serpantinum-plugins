@@ -655,14 +655,14 @@
     {
       "id": "eclipsefatima.quick-lens",
       "repo": "eclipseFATIMA/serpantinum-quick-lens",
-      "commit": "acdaa1f0f40b8debc10d0a1621772c30fa92ae0b",
-      "version": "1.0.0",
+      "commit": "96ae070c8e5ce90098d9ce0acf73d73604a56081",
+      "version": "2.0.0",
       "name": "Quick Lens",
-      "description": "Circle to search, Live Text OCR, and local QR scanner for Wayland with a movable Google Lens popup. Local clipboard mode by default; optional auto-upload uses tmpfiles.org (60-minute expiry).",
+      "description": "Circle to search, Live Text OCR, inline translation (translate.googleapis.com with api.mymemory.translated.net fallback), and local QR scanner for Wayland. Inserts crops locally by default; optional URL upload uses tmpfiles.org (60-minute expiry).",
       "authors": [
         "eclipsefatima"
       ],
-      "icon": "󰋯",
+      "icon": "󰧶",
       "permissions": [
         "exec",
         "clipboard",
@@ -677,9 +677,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-quick-lens/acdaa1f0f40b8debc10d0a1621772c30fa92ae0b/preview.png",
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-quick-lens/96ae070c8e5ce90098d9ce0acf73d73604a56081/preview.png",
       "addedAt": "2026-12-29T15:12:44Z",
-      "approvedAt": "2026-12-29T15:12:44Z"
+      "approvedAt": "2026-12-29T21:36:18Z"
     },
     {
       "id": "eclipsefatima.vpn-hub",
