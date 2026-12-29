@@ -1361,6 +1361,41 @@
       "approvedAt": "2026-12-27T10:31:23Z"
     },
     {
+      "id": "theolaederach.home-assistant",
+      "repo": "theolaederach/serpantinum-home-assistant",
+      "commit": "294651b898b8139b45415aac805ec7a577213ac4",
+      "version": "0.1.0",
+      "name": "Home Assistant",
+      "description": "Control your Home Assistant devices from the bar. Contacts only the Home Assistant server you set up",
+      "authors": [
+        "theolaederach"
+      ],
+      "icon": "󰟐",
+      "tags": [
+        "home assistant",
+        "smart home",
+        "lights",
+        "sensors",
+        "domotique"
+      ],
+      "permissions": [
+        "network",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/theolaederach/serpantinum-home-assistant",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "menuItems",
+        "popups"
+      ],
+      "preview": "https://raw.githubusercontent.com/theolaederach/serpantinum-home-assistant/294651b898b8139b45415aac805ec7a577213ac4/preview.png",
+      "addedAt": "2026-12-29T19:42:48Z",
+      "approvedAt": "2026-12-29T19:42:48Z"
+    },
+    {
       "id": "vam.pinned-files",
       "repo": "adrx-1/serpantinum-pinned-files",
       "commit": "a6d912ee3cc4f38ca8b20b2cfdb0cf637203ce95",
