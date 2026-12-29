@@ -633,6 +633,35 @@
       "approvedAt": "2026-12-29T12:39:46Z"
     },
     {
+      "id": "mrmodel.music",
+      "repo": "MrModelOS/serpantinum-music",
+      "commit": "2cfa0f8bdd6b1a8a2cb39cda35aa8bde3cccf4c4",
+      "version": "0.3.1",
+      "name": "Music · MrModel",
+      "description": "Pick which MPRIS player to control, loop part of a track and search your ratings. Yandex Music support is off by default.",
+      "authors": [
+        "MrModelOS"
+      ],
+      "icon": "󰎈",
+      "permissions": [
+        "media",
+        "exec",
+        "network"
+      ],
+      "api": 1,
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "launcher",
+        "menuItems",
+        "quickActions",
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/MrModelOS/serpantinum-music/2cfa0f8bdd6b1a8a2cb39cda35aa8bde3cccf4c4/preview.png",
+      "addedAt": "2026-12-29T12:40:03Z",
+      "approvedAt": "2026-12-29T12:40:03Z"
+    },
+    {
       "id": "mrquster.dynamic-island",
       "repo": "MrQuster/serpantinum-dynamic-island",
       "commit": "2dc628520c6e2bc063b293d6b0703078b84ff31d",
