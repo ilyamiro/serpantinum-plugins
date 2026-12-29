@@ -2,6 +2,38 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "aidzyki.screen-lyrics",
+      "repo": "Aidzyki/serpantinum-screen-lyrics",
+      "commit": "553b271b16b0355dd24d90acaa15c7580dcae520",
+      "version": "1.1.1",
+      "name": "Screen Lyrics",
+      "description": "A click-through line of synced lyrics above your windows. Uses the Serpantinum lyrics service, which may send track metadata to NetEase and LRCLIB.",
+      "authors": [
+        "Aidzyki"
+      ],
+      "icon": "󰎈",
+      "tags": [
+        "lyrics",
+        "overlay",
+        "music",
+        "media"
+      ],
+      "permissions": [
+        "media",
+        "network"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.2",
+      "homepage": "https://github.com/Aidzyki/serpantinum-screen-lyrics",
+      "license": "MIT",
+      "contributes": [
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/Aidzyki/serpantinum-screen-lyrics/553b271b16b0355dd24d90acaa15c7580dcae520/preview.png",
+      "addedAt": "2026-12-29T15:12:27Z",
+      "approvedAt": "2026-12-29T15:12:27Z"
+    },
+    {
       "id": "akksh.orb-assistant",
       "repo": "helo-pro/orb-assistant",
       "commit": "d8a5b29563481eaf5e18ecb7b5836a3a35df6349",
