@@ -266,8 +266,8 @@
     {
       "id": "chelovek231.atmosphere",
       "repo": "Chelovek231/serpantinum-atmosphere",
-      "commit": "35fe810b7995ce3fd943169259811466ff115cf1",
-      "version": "1.0.0",
+      "commit": "ea543c94351135e14b694b152b3f78cc7bb12526",
+      "version": "1.0.1",
       "name": "Atmosphere",
       "description": "Live hitch-proof desktop atmosphere effects (Aurora, Rain, Snow, Sakura, Autumn, Fireflies, Cosmos) with automatic weather and time-of-day sync.",
       "authors": [
@@ -298,9 +298,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-atmosphere/35fe810b7995ce3fd943169259811466ff115cf1/preview.png",
+      "preview": "https://raw.githubusercontent.com/Chelovek231/serpantinum-atmosphere/ea543c94351135e14b694b152b3f78cc7bb12526/preview.png",
       "addedAt": "2026-12-29T21:35:34Z",
-      "approvedAt": "2026-12-29T21:35:34Z"
+      "approvedAt": "2026-12-29T23:26:51Z"
     },
     {
       "id": "chelovek231.classic-weather",
