@@ -2,6 +2,36 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "akksh.orb-assistant",
+      "repo": "helo-pro/orb-assistant",
+      "commit": "d8a5b29563481eaf5e18ecb7b5836a3a35df6349",
+      "version": "0.2.0",
+      "name": "Orb Assistant",
+      "description": "A Codex-powered desktop assistant with optional local Whisper dictation.",
+      "authors": [
+        "Orb Assistant contributors"
+      ],
+      "tags": [
+        "assistant",
+        "ai",
+        "voice"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/helo-pro/orb-assistant/d8a5b29563481eaf5e18ecb7b5836a3a35df6349/preview.png",
+      "addedAt": "2026-12-29T13:53:41Z",
+      "approvedAt": "2026-12-29T13:53:41Z"
+    },
+    {
       "id": "archupdater.packages",
       "repo": "saivan4ick/serpantinum-arch-updater",
       "commit": "ada65bf684b92a0f7a19ead13b70f1fa37ec7425",
