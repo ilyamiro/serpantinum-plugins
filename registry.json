@@ -64,6 +64,36 @@
       "approvedAt": "2026-12-28T22:18:31Z"
     },
     {
+      "id": "bjork133.terminal-ascii",
+      "repo": "Bjork133/terminal-ascii",
+      "commit": "df28da49af2cb1ec71d2a5b528756940e399c195",
+      "version": "0.1.0",
+      "name": "Terminal ASCII",
+      "description": "Runs a terminal command and plays its output as a live ASCII animation on the desktop. Needs python3.",
+      "authors": [
+        "Bjork133"
+      ],
+      "icon": "󰆍",
+      "tags": [
+        "terminal",
+        "ascii",
+        "animation",
+        "widget"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.1",
+      "license": "MIT",
+      "contributes": [
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/Bjork133/terminal-ascii/df28da49af2cb1ec71d2a5b528756940e399c195/preview.png",
+      "addedAt": "2026-12-29T10:24:22Z",
+      "approvedAt": "2026-12-29T10:24:22Z"
+    },
+    {
       "id": "blueberry.ambient",
       "repo": "BlueBerry2100/serpantinum-ambient-plugin",
       "commit": "c69412de39410513ef51d760706421740bcd6fe3",
