@@ -878,6 +878,38 @@
       "approvedAt": "2026-12-27T12:57:19Z"
     },
     {
+      "id": "krishiv.openrgb",
+      "repo": "krishiv2489/serpantinum-openrgb",
+      "commit": "7a067e5f6c4b5d97ae43a031f1ed66fea2555ea9",
+      "version": "1.0.1",
+      "name": "OpenRGB",
+      "description": "Control lights through the local OpenRGB SDK. Optionally start a local server when needed.",
+      "authors": [
+        "Krishiv"
+      ],
+      "icon": "󰌶",
+      "tags": [
+        "lighting",
+        "rgb",
+        "mouse",
+        "theme"
+      ],
+      "permissions": [
+        "exec",
+        "system"
+      ],
+      "api": 1,
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/krishiv2489/serpantinum-openrgb/7a067e5f6c4b5d97ae43a031f1ed66fea2555ea9/preview.png",
+      "addedAt": "2026-12-30T11:51:19Z",
+      "approvedAt": "2026-12-30T11:51:19Z"
+    },
+    {
       "id": "lumkmoo.usbtool",
       "repo": "lumkmoo/serpantinum-usbtool",
       "commit": "6d30bc1d99e789057dbdb04e77c4e5bae5902987",
