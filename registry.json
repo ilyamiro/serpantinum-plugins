@@ -825,6 +825,41 @@
       "approvedAt": "2026-12-29T13:44:17Z"
     },
     {
+      "id": "ignatiliya.music-search",
+      "repo": "ignatiliya1/serpantinum-music-search",
+      "commit": "b51849a746a893229d59c503c87406e05237460a",
+      "version": "1.0.0",
+      "name": "Music search",
+      "description": "Type @ in the launcher to find songs and @@ to find artists, and open them in the music app you pick. Searches ask Deezer, Apple or your own spotify_player.",
+      "authors": [
+        "ignatiliya"
+      ],
+      "icon": "󰝚",
+      "tags": [
+        "music",
+        "launcher",
+        "search",
+        "spotify",
+        "youtube music",
+        "deezer"
+      ],
+      "permissions": [
+        "network",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.2",
+      "homepage": "https://github.com/ignatiliya1/serpantinum-music-search",
+      "license": "MIT",
+      "contributes": [
+        "launcher",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/ignatiliya1/serpantinum-music-search/b51849a746a893229d59c503c87406e05237460a/preview.png",
+      "addedAt": "2026-12-30T15:53:13Z",
+      "approvedAt": "2026-12-30T15:53:13Z"
+    },
+    {
       "id": "ignatiliya.widget-eraser",
       "repo": "ignatiliya1/serpantinum-widget-eraser",
       "commit": "c6e6bf0ed06be381c49f6e0f0cbb5bd66941a126",
