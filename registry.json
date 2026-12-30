@@ -756,6 +756,41 @@
       "approvedAt": "2026-12-30T15:53:44Z"
     },
     {
+      "id": "eclipsefatima.startup-manager",
+      "repo": "eclipseFATIMA/serpantinum-startup-manager",
+      "commit": "108fd1980d6f042cc1b6868e050d5114b28e24e0",
+      "version": "1.0.0",
+      "name": "Startup & services manager",
+      "description": "Manage XDG autostart applications and systemd user services right inside Serpantinum Settings: toggle autostart apps, add installed apps or custom commands, start/stop/restart units, and inspect journalctl logs.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰑣",
+      "tags": [
+        "startup",
+        "autostart",
+        "systemd",
+        "services",
+        "journalctl",
+        "settings",
+        "system"
+      ],
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.1",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "settingsTabs"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-startup-manager/108fd1980d6f042cc1b6868e050d5114b28e24e0/preview.png",
+      "addedAt": "2026-12-30T15:54:01Z",
+      "approvedAt": "2026-12-30T15:54:01Z"
+    },
+    {
       "id": "eclipsefatima.vpn-hub",
       "repo": "eclipseFATIMA/serpantinum-vpn-hub",
       "commit": "23b26952ed0f6d4cb55587942ec1fbd40feda32d",
