@@ -912,8 +912,8 @@
     {
       "id": "lumkmoo.usbtool",
       "repo": "lumkmoo/serpantinum-usbtool",
-      "commit": "6d30bc1d99e789057dbdb04e77c4e5bae5902987",
-      "version": "1.0.1",
+      "commit": "df07f09bfa807ac7988a10566cac160325923129",
+      "version": "1.0.2",
       "name": "USB Tool",
       "description": "Mount, eject, format and flash USB drives",
       "authors": [
@@ -928,9 +928,9 @@
       "contributes": [
         "quickActions"
       ],
-      "preview": "https://raw.githubusercontent.com/lumkmoo/serpantinum-usbtool/6d30bc1d99e789057dbdb04e77c4e5bae5902987/preview.png",
+      "preview": "https://raw.githubusercontent.com/lumkmoo/serpantinum-usbtool/df07f09bfa807ac7988a10566cac160325923129/preview.png",
       "addedAt": "2026-12-29T10:24:36Z",
-      "approvedAt": "2026-12-29T10:24:36Z"
+      "approvedAt": "2026-12-30T11:51:52Z"
     },
     {
       "id": "mrmodel.keybinds",
