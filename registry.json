@@ -719,6 +719,43 @@
       "approvedAt": "2026-12-29T21:36:18Z"
     },
     {
+      "id": "eclipsefatima.retro-player",
+      "repo": "eclipseFATIMA/serpantinum-retro-player",
+      "commit": "645f8cf46b36294aa81d46fb46d77438749dbd43",
+      "version": "1.0.0",
+      "name": "Vinyl & cassette desk player",
+      "description": "Interactive retro desktop music player with two faces: a spinning vinyl turntable with live MPRIS album art and articulated tonearm, and a cassette deck with rotating toothed reels and dynamic tape packs.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰀥",
+      "tags": [
+        "music",
+        "media",
+        "vinyl",
+        "cassette",
+        "retro",
+        "turntable",
+        "mpris",
+        "player",
+        "widget"
+      ],
+      "permissions": [
+        "media",
+        "audio"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-retro-player/645f8cf46b36294aa81d46fb46d77438749dbd43/preview.png",
+      "addedAt": "2026-12-30T15:53:44Z",
+      "approvedAt": "2026-12-30T15:53:44Z"
+    },
+    {
       "id": "eclipsefatima.vpn-hub",
       "repo": "eclipseFATIMA/serpantinum-vpn-hub",
       "commit": "23b26952ed0f6d4cb55587942ec1fbd40feda32d",
