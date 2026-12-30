@@ -972,6 +972,38 @@
       "approvedAt": "2026-12-30T11:51:19Z"
     },
     {
+      "id": "lukinu.flutter",
+      "repo": "Lukinu2011/serpantinum-flutter",
+      "commit": "95c49a34fe486d074f00a5f0d74f7807b4afca03",
+      "version": "1.2.0",
+      "name": "Flutter",
+      "description": "Run, reload and build your Flutter apps in a quick actions tab. Open the Flutter tab, add your folders with the folder button, then choose the app and its version",
+      "authors": [
+        "Lukinu"
+      ],
+      "icon": "",
+      "tags": [
+        "flutter",
+        "development",
+        "android"
+      ],
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/Lukinu2011/serpantinum-flutter",
+      "license": "MIT",
+      "contributes": [
+        "quickActions",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/Lukinu2011/serpantinum-flutter/95c49a34fe486d074f00a5f0d74f7807b4afca03/preview.png",
+      "addedAt": "2026-12-30T15:53:30Z",
+      "approvedAt": "2026-12-30T15:53:30Z"
+    },
+    {
       "id": "lumkmoo.usbtool",
       "repo": "lumkmoo/serpantinum-usbtool",
       "commit": "df07f09bfa807ac7988a10566cac160325923129",
