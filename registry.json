@@ -1027,8 +1027,8 @@
     {
       "id": "hamza-abdelmoumene.departures",
       "repo": "hamza-abdelmoumene/serpantinum-departures",
-      "commit": "811c09e7cc2a748e7818ffe4a6834bdbb4883c2b",
-      "version": "1.1.3",
+      "commit": "3491768ccc079bfa5294297028c39efc5ca3b105",
+      "version": "1.1.4",
       "name": "Departures",
       "description": "A split-flap station board for your day. Your plans are the trains, the song that plays arrives when it ends, and the last departure is always tomorrow. Can show your Google Calendar too, if you switch it on.",
       "authors": [
@@ -1060,9 +1060,9 @@
         "settings",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-departures/811c09e7cc2a748e7818ffe4a6834bdbb4883c2b/preview.png",
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-departures/3491768ccc079bfa5294297028c39efc5ca3b105/preview.png",
       "addedAt": "2026-12-30T21:33:07Z",
-      "approvedAt": "2026-12-30T21:33:07Z"
+      "approvedAt": "2026-12-30T23:46:03Z"
     },
     {
       "id": "hamza-abdelmoumene.time-capsule",
