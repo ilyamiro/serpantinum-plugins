@@ -1065,6 +1065,44 @@
       "approvedAt": "2026-12-30T21:33:07Z"
     },
     {
+      "id": "hamza-abdelmoumene.time-capsule",
+      "repo": "hamza-abdelmoumene/serpantinum-time-capsule",
+      "commit": "e4c59657dbd48da56b1366f48c3255189eb961ab",
+      "version": "1.0.1",
+      "name": "Time Capsule",
+      "description": "Write a letter to your future self. It lies sealed on your desktop until its day comes, and then brings back the song, the weather and the wallpaper of the day you wrote it.",
+      "authors": [
+        "Hamza-Abdelmoumene"
+      ],
+      "icon": "󰇮",
+      "tags": [
+        "letter",
+        "journal",
+        "notes",
+        "future",
+        "memories",
+        "fun"
+      ],
+      "permissions": [
+        "media",
+        "wallpaper",
+        "weather"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/hamza-abdelmoumene/serpantinum-time-capsule",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-time-capsule/e4c59657dbd48da56b1366f48c3255189eb961ab/preview.png",
+      "addedAt": "2026-12-30T23:45:49Z",
+      "approvedAt": "2026-12-30T23:45:49Z"
+    },
+    {
       "id": "ignatiliya.cover-wallpaper",
       "repo": "ignatiliya1/serpantinum-cover-wallpaper",
       "commit": "a5493c7c4e221c2d799e03d1c8f011e6fa66a6ce",
