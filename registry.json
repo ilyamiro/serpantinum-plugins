@@ -868,6 +868,37 @@
       "approvedAt": "2026-12-29T13:44:32Z"
     },
     {
+      "id": "eclipsefatima.widget-3d",
+      "repo": "eclipseFATIMA/serpantinum-widget-3d",
+      "commit": "d288cdb1bf7c32ac00b5b6df4cee8a5988a69532",
+      "version": "1.0.0",
+      "name": "3D widgets",
+      "description": "Turn any desktop widget into a sculpted 3D matte or crystal-glass slab with real raymarched depth, rounded beveled edges, floating shadow, specular sheen, and interactive cursor hover tilt.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󰆧",
+      "tags": [
+        "widgets",
+        "3d",
+        "extrusion",
+        "perspective",
+        "glass",
+        "shadow",
+        "hover",
+        "parallax"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "license": "MIT",
+      "contributes": [
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-widget-3d/d288cdb1bf7c32ac00b5b6df4cee8a5988a69532/preview.png",
+      "addedAt": "2026-12-30T20:29:02Z",
+      "approvedAt": "2026-12-30T20:29:02Z"
+    },
+    {
       "id": "eclipsefatima.wireless-battery",
       "repo": "eclipseFATIMA/serpantinum-wireless-battery",
       "commit": "713a8103236beee7915d65ece7f5e4b1679b65bb",
