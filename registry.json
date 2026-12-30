@@ -2224,8 +2224,8 @@
     {
       "id": "sirovael.music-player",
       "repo": "Sirovael/serpantinum-music-player",
-      "commit": "23da5f98b5859527043f092e2991540634cdacd3",
-      "version": "1.0.0",
+      "commit": "4a596730c69fae8cc23ca447712ccc121ae56eb2",
+      "version": "1.1.0",
       "name": "Music player and downloader",
       "description": "Download music and play it. Search YouTube, save songs as audio files in your Music folder, sort them into playlists, and play them offline with synced lyrics, a sound ring, looks and widgets. Searches and downloads go to YouTube through yt-dlp, missing lyrics come from lrclib.net.",
       "authors": [
@@ -2260,9 +2260,9 @@
         "settingsTabs",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/Sirovael/serpantinum-music-player/23da5f98b5859527043f092e2991540634cdacd3/preview.png",
+      "preview": "https://raw.githubusercontent.com/Sirovael/serpantinum-music-player/4a596730c69fae8cc23ca447712ccc121ae56eb2/preview.png",
       "addedAt": "2026-12-30T20:30:00Z",
-      "approvedAt": "2026-12-30T20:30:00Z"
+      "approvedAt": "2026-12-30T23:46:25Z"
     },
     {
       "id": "spectra142.sticky-notes",
