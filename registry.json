@@ -935,6 +935,34 @@
       "approvedAt": "2026-12-29T13:44:17Z"
     },
     {
+      "id": "exieeez.rize",
+      "repo": "exieeeznomain/serpantinum-rize",
+      "commit": "5683c36296285dcc3962bf264e85ab636368b7b2",
+      "version": "0.1.2",
+      "name": "RIZE",
+      "description": "Search music, import playlists and control RIZE from the bar or dock",
+      "authors": [
+        "exieeeznomain"
+      ],
+      "icon": "󰎈",
+      "permissions": [
+        "exec",
+        "clipboard",
+        "network"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/exieeeznomain/serpantinum-rize",
+      "license": "GPL-3.0-only",
+      "contributes": [
+        "additions",
+        "barModules"
+      ],
+      "preview": "https://raw.githubusercontent.com/exieeeznomain/serpantinum-rize/5683c36296285dcc3962bf264e85ab636368b7b2/preview.png",
+      "addedAt": "2026-12-30T18:36:22Z",
+      "approvedAt": "2026-12-30T18:36:22Z"
+    },
+    {
       "id": "ignatiliya.music-search",
       "repo": "ignatiliya1/serpantinum-music-search",
       "commit": "b51849a746a893229d59c503c87406e05237460a",
