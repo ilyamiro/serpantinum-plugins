@@ -621,6 +621,44 @@
       "approvedAt": "2026-12-29T19:43:19Z"
     },
     {
+      "id": "eclipsefatima.battery-guard",
+      "repo": "eclipseFATIMA/serpantinum-battery-guard",
+      "commit": "14d9cc2ac1b61e90f9b4ebb5bb219e3a701c6c96",
+      "version": "1.0.0",
+      "name": "Battery guard & wattmeter",
+      "description": "Settings tab for laptops: hardware charge limit (Dell, ThinkPad, ASUS, IdeaPad, LG, Acer), live wattmeter with sparkline, battery health & wear, and power profile switcher.",
+      "authors": [
+        "eclipsefatima"
+      ],
+      "icon": "󱟢",
+      "tags": [
+        "battery",
+        "laptop",
+        "wattmeter",
+        "power",
+        "charge-limit",
+        "health",
+        "dell",
+        "thinkpad",
+        "asus",
+        "settings"
+      ],
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.1",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "settingsTabs"
+      ],
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-battery-guard/14d9cc2ac1b61e90f9b4ebb5bb219e3a701c6c96/preview.png",
+      "addedAt": "2026-12-30T15:54:17Z",
+      "approvedAt": "2026-12-30T15:54:17Z"
+    },
+    {
       "id": "eclipsefatima.fastfetch-widget",
       "repo": "eclipseFATIMA/serpantinum-fastfetch-widget",
       "commit": "59c25cc1cd65c6f71609d37fbf603cf922ff2eb0",
