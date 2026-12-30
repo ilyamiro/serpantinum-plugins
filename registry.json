@@ -1765,8 +1765,8 @@
     {
       "id": "serpantinum.radio",
       "repo": "ilyamiro/serpantinum-radio",
-      "commit": "1d3530727cb00e714161dd61e61f7e96194e1a05",
-      "version": "1.0.5",
+      "commit": "bfc2aab1e24e16132f94352b284fea6e102b7723",
+      "version": "1.0.6",
       "name": "World radio",
       "description": "Radio stations from all over the world, with a dial to tune them. The station list comes from radio-browser.info",
       "authors": [
@@ -1790,13 +1790,14 @@
       "license": "MIT",
       "contributes": [
         "barModules",
+        "launcher",
         "menuItems",
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-radio/1d3530727cb00e714161dd61e61f7e96194e1a05/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-radio/bfc2aab1e24e16132f94352b284fea6e102b7723/preview.png",
       "addedAt": "2026-12-28T11:15:19Z",
-      "approvedAt": "2026-12-28T22:26:02Z"
+      "approvedAt": "2026-12-30T19:48:17Z"
     },
     {
       "id": "serpantinum.wifi-adapters",
