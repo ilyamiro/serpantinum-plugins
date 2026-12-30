@@ -1118,6 +1118,38 @@
       "approvedAt": "2026-12-30T15:52:56Z"
     },
     {
+      "id": "ignatiliya.year-dots",
+      "repo": "ignatiliya1/serpantinum-year-dots",
+      "commit": "5a05cd475b2361bc19510b640a72960dbc29327e",
+      "version": "1.0.0",
+      "name": "Year in dots",
+      "description": "Your year as a grid of days, like on GitHub: the longer you used the PC, the brighter the day",
+      "authors": [
+        "ignatiliya"
+      ],
+      "icon": "󰃭",
+      "tags": [
+        "widgets",
+        "year",
+        "heatmap",
+        "screen time"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.2",
+      "homepage": "https://github.com/ignatiliya1/serpantinum-year-dots",
+      "license": "MIT",
+      "contributes": [
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/ignatiliya1/serpantinum-year-dots/5a05cd475b2361bc19510b640a72960dbc29327e/preview.png",
+      "addedAt": "2026-12-30T20:28:48Z",
+      "approvedAt": "2026-12-30T20:28:48Z"
+    },
+    {
       "id": "kleberzin245.checkbox-burst",
       "repo": "kleberzin245-GIT/checkbox-burst",
       "commit": "b4b61008827d9fbc0e68955fb8025d0b9e9efd3e",
