@@ -194,10 +194,10 @@
     {
       "id": "blueberry.ambient",
       "repo": "BlueBerry2100/serpantinum-ambient-plugin",
-      "commit": "c69412de39410513ef51d760706421740bcd6fe3",
-      "version": "2.2.1",
+      "commit": "3b7465cf183eb5382039131c7578d5bf159b1b3a",
+      "version": "2.4.0",
       "name": "Ambient",
-      "description": "Mix local sounds and three noise colors, save presets and control playback from a desktop widget or media keys.",
+      "description": "Mix local sounds and three noise colors, save presets and control playback from a desktop widget or media keys. · Sound library (GitHub)",
       "authors": [
         "BlueBerry2100"
       ],
@@ -212,7 +212,8 @@
       ],
       "permissions": [
         "exec",
-        "compositor"
+        "compositor",
+        "network"
       ],
       "api": 1,
       "serpantinum": ">=2.8.0",
@@ -222,9 +223,9 @@
         "widgets",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/BlueBerry2100/serpantinum-ambient-plugin/c69412de39410513ef51d760706421740bcd6fe3/preview.png",
+      "preview": "https://raw.githubusercontent.com/BlueBerry2100/serpantinum-ambient-plugin/3b7465cf183eb5382039131c7578d5bf159b1b3a/preview.png",
       "addedAt": "2026-12-28T11:15:02Z",
-      "approvedAt": "2026-12-28T11:15:02Z"
+      "approvedAt": "2026-12-30T11:52:42Z"
     },
     {
       "id": "blueberry.keybinds",
