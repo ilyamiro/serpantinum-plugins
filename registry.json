@@ -1092,6 +1092,38 @@
       "approvedAt": "2026-12-30T15:53:13Z"
     },
     {
+      "id": "ignatiliya.wallpaper-layouts",
+      "repo": "ignatiliya1/serpantinum-wallpaper-layouts",
+      "commit": "cb6b9572e9a0dc5d89a4779f21faa981c5ad31ad",
+      "version": "1.0.1",
+      "name": "Wallpaper layouts",
+      "description": "Every wallpaper keeps its own desktop widgets. Change them on one wallpaper, and they come back with it.",
+      "authors": [
+        "ignatiliya"
+      ],
+      "icon": "󰕮",
+      "tags": [
+        "widgets",
+        "wallpaper",
+        "layout",
+        "presets"
+      ],
+      "permissions": [
+        "wallpaper"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/ignatiliya1/serpantinum-wallpaper-layouts",
+      "license": "MIT",
+      "contributes": [
+        "additions",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/ignatiliya1/serpantinum-wallpaper-layouts/cb6b9572e9a0dc5d89a4779f21faa981c5ad31ad/preview.png",
+      "addedAt": "2026-12-30T20:29:46Z",
+      "approvedAt": "2026-12-30T20:29:46Z"
+    },
+    {
       "id": "ignatiliya.widget-eraser",
       "repo": "ignatiliya1/serpantinum-widget-eraser",
       "commit": "c6e6bf0ed06be381c49f6e0f0cbb5bd66941a126",
