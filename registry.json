@@ -1729,8 +1729,8 @@
     {
       "id": "serpantinum.phone-connect",
       "repo": "ilyamiro/serpantinum-phone-connect",
-      "commit": "823dde975a213057390fc07ac14f145458d19988",
-      "version": "1.0.1",
+      "commit": "7547aea82020c40027eeb12dac9e0abee6a68d36",
+      "version": "1.0.2",
       "name": "Phone Connect",
       "description": "Phone battery, notifications, files and text through KDE Connect",
       "authors": [
@@ -1752,14 +1752,15 @@
       "license": "MIT",
       "contributes": [
         "barModules",
+        "launcher",
         "menuItems",
         "popups",
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-phone-connect/823dde975a213057390fc07ac14f145458d19988/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-phone-connect/7547aea82020c40027eeb12dac9e0abee6a68d36/preview.png",
       "addedAt": "2026-12-27T00:09:56Z",
-      "approvedAt": "2026-12-28T20:45:35Z"
+      "approvedAt": "2026-12-30T19:48:03Z"
     },
     {
       "id": "serpantinum.radio",
