@@ -1830,8 +1830,8 @@
     {
       "id": "serpantinum.world-news",
       "repo": "ilyamiro/serpantinum-world-news",
-      "commit": "10c97d0a2c96d488c7340a1266638ac7c32ec2b5",
-      "version": "1.0.0",
+      "commit": "a7653e6b07d067c37cd27ab1c1383afe54ef7bba",
+      "version": "1.0.1",
       "name": "World news",
       "description": "News from 250 sources in 35 languages, with a front page, a news map, a reader and a widget in five looks",
       "authors": [
@@ -1857,14 +1857,15 @@
       "license": "AGPL-3.0-or-later",
       "contributes": [
         "barModules",
+        "launcher",
         "menuItems",
         "popups",
         "settings",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-world-news/10c97d0a2c96d488c7340a1266638ac7c32ec2b5/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-world-news/a7653e6b07d067c37cd27ab1c1383afe54ef7bba/preview.png",
       "addedAt": "2026-12-30T16:57:39Z",
-      "approvedAt": "2026-12-30T16:57:39Z"
+      "approvedAt": "2026-12-30T19:47:46Z"
     },
     {
       "id": "spectra142.sticky-notes",
