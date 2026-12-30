@@ -1762,8 +1762,8 @@
     {
       "id": "serpantinum.connections",
       "repo": "ilyamiro/serpantinum-connections",
-      "commit": "f310cf572390b9f10734ad2daed68cb477b77978",
-      "version": "1.0.4",
+      "commit": "acd8fb0a135c088f01f846a5c5c43ec85cf214a9",
+      "version": "1.0.5",
       "name": "Connections",
       "description": "A clear network popup with every option of NetworkManager: Wi-Fi, certificates, VPN, hotspot and more",
       "authors": [
@@ -1788,9 +1788,9 @@
       "contributes": [
         "launcher"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-connections/f310cf572390b9f10734ad2daed68cb477b77978/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-connections/acd8fb0a135c088f01f846a5c5c43ec85cf214a9/preview.png",
       "addedAt": "2026-12-30T13:01:28Z",
-      "approvedAt": "2026-12-30T19:48:33Z"
+      "approvedAt": "2026-12-30T21:11:19Z"
     },
     {
       "id": "serpantinum.cursors",
