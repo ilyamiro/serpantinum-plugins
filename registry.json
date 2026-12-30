@@ -1494,8 +1494,8 @@
     {
       "id": "serpantinum.ai-usage",
       "repo": "ilyamiro/serpantinum-ai-usage",
-      "commit": "1067db36b85d4b523502781af4ff05acf9a3a8cb",
-      "version": "1.1.4",
+      "commit": "41070b228393005061ffba49e5ef12740de29106",
+      "version": "1.1.5",
       "name": "AI Usage",
       "description": "Limits and tokens of Claude Code, Codex, Antigravity and OpenCode. Asks Anthropic, OpenAI, Google and OpenCode for your limits",
       "authors": [
@@ -1526,9 +1526,9 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-ai-usage/1067db36b85d4b523502781af4ff05acf9a3a8cb/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-ai-usage/41070b228393005061ffba49e5ef12740de29106/preview.png",
       "addedAt": "2026-12-27T22:50:24Z",
-      "approvedAt": "2026-12-30T19:47:03Z"
+      "approvedAt": "2026-12-30T19:55:39Z"
     },
     {
       "id": "serpantinum.bongo-cat",
