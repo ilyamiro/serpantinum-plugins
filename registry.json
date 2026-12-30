@@ -963,6 +963,37 @@
       "approvedAt": "2026-12-30T18:36:22Z"
     },
     {
+      "id": "goutham.extra-dim",
+      "repo": "gouthamkrishnap/serpantinum-extra-dim",
+      "commit": "71bee8d8976b77e70ff4d4f39ade18775a103572",
+      "version": "1.0.0",
+      "name": "Extra dim",
+      "description": "Dim a screen below its lowest brightness",
+      "authors": [
+        "gouthamkrishnap"
+      ],
+      "icon": "󰃞",
+      "tags": [
+        "display",
+        "brightness",
+        "dim",
+        "night"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/gouthamkrishnap/serpantinum-extra-dim",
+      "license": "MIT",
+      "contributes": [
+        "settingsCards"
+      ],
+      "preview": "https://raw.githubusercontent.com/gouthamkrishnap/serpantinum-extra-dim/71bee8d8976b77e70ff4d4f39ade18775a103572/preview.png",
+      "addedAt": "2026-12-30T18:41:02Z",
+      "approvedAt": "2026-12-30T18:41:02Z"
+    },
+    {
       "id": "ignatiliya.music-search",
       "repo": "ignatiliya1/serpantinum-music-search",
       "commit": "b51849a746a893229d59c503c87406e05237460a",
