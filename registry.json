@@ -1660,6 +1660,44 @@
       "approvedAt": "2026-12-28T20:55:23Z"
     },
     {
+      "id": "nathant.task-center",
+      "repo": "Nathant16/serpantinum-task-center",
+      "commit": "91fc12a15253fd7bc80650ab235289b1352d29c4",
+      "version": "0.1.0",
+      "name": "Task Center",
+      "description": "Task manager in the bar: top resource consumers by CPU, GPU, RAM, disk I/O and network, with an end-task button.",
+      "authors": [
+        "Nathant"
+      ],
+      "icon": "󰓅",
+      "tags": [
+        "system",
+        "monitor",
+        "processes",
+        "task manager",
+        "cpu",
+        "gpu",
+        "ram",
+        "disk",
+        "network"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/Nathant16/serpantinum-task-center",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-task-center/91fc12a15253fd7bc80650ab235289b1352d29c4/preview.png",
+      "addedAt": "2026-12-30T23:45:35Z",
+      "approvedAt": "2026-12-30T23:45:35Z"
+    },
+    {
       "id": "nathant.tunsplitter",
       "repo": "Nathant16/serpantinum-tunsplitter",
       "commit": "1eb88d9c69883d4dcf9edfdf8ac12681c86d192d",
