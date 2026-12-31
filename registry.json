@@ -996,8 +996,8 @@
     {
       "id": "goutham.extra-dim",
       "repo": "gouthamkrishnap/serpantinum-extra-dim",
-      "commit": "71bee8d8976b77e70ff4d4f39ade18775a103572",
-      "version": "1.0.0",
+      "commit": "6e2224ddf1fe3049c86922b4a15b140e2d3a61c6",
+      "version": "1.0.1",
       "name": "Extra dim",
       "description": "Dim a screen below its lowest brightness",
       "authors": [
@@ -1020,9 +1020,9 @@
       "contributes": [
         "settingsCards"
       ],
-      "preview": "https://raw.githubusercontent.com/gouthamkrishnap/serpantinum-extra-dim/71bee8d8976b77e70ff4d4f39ade18775a103572/preview.png",
+      "preview": "https://raw.githubusercontent.com/gouthamkrishnap/serpantinum-extra-dim/6e2224ddf1fe3049c86922b4a15b140e2d3a61c6/preview.png",
       "addedAt": "2026-12-30T18:41:02Z",
-      "approvedAt": "2026-12-30T18:41:02Z"
+      "approvedAt": "2026-12-31T19:30:05Z"
     },
     {
       "id": "hamza-abdelmoumene.departures",
