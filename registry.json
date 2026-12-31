@@ -1568,8 +1568,8 @@
     {
       "id": "nathant.disk-center",
       "repo": "Nathant16/serpantinum-disk-center",
-      "commit": "0ac1fe0b5ed9356e98b278412502215d03132053",
-      "version": "0.1.0",
+      "commit": "c7b56464094325a469faf25373d5b445d7f90cc2",
+      "version": "0.1.1",
       "name": "Disk center",
       "description": "Drive health, SMART attributes, temperatures, partitions and a CrystalDiskMark-style file benchmark.",
       "authors": [
@@ -1595,9 +1595,9 @@
       "contributes": [
         "settingsTabs"
       ],
-      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-disk-center/0ac1fe0b5ed9356e98b278412502215d03132053/preview.png",
+      "preview": "https://raw.githubusercontent.com/Nathant16/serpantinum-disk-center/c7b56464094325a469faf25373d5b445d7f90cc2/preview.png",
       "addedAt": "2026-12-30T20:29:16Z",
-      "approvedAt": "2026-12-30T20:29:16Z"
+      "approvedAt": "2026-12-31T10:11:30Z"
     },
     {
       "id": "nathant.fingerprints",
