@@ -1402,6 +1402,38 @@
       "approvedAt": "2026-12-30T11:51:52Z"
     },
     {
+      "id": "mrmodel.dragfx",
+      "repo": "MrModelOS/serpantinum-dragfx",
+      "commit": "30e794e413598c45906509a81cdb3b47bb3228a7",
+      "version": "1.0.0",
+      "name": "Drag FX",
+      "description": "A ZIP unzips, a Markdown checklist ticks itself off and a photo bursts into pixels. Try 36 drag effects here or use them in Ski and other Wayland apps on Hyprland with Lua.",
+      "authors": [
+        "MrModelOS"
+      ],
+      "icon": "󰆽",
+      "tags": [
+        "drag-and-drop",
+        "files",
+        "animation"
+      ],
+      "permissions": [
+        "compositor",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "homepage": "https://github.com/MrModelOS/serpantinum-dragfx",
+      "license": "AGPL-3.0-or-later",
+      "contributes": [
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/MrModelOS/serpantinum-dragfx/30e794e413598c45906509a81cdb3b47bb3228a7/preview.webp",
+      "addedAt": "2026-12-31T19:30:17Z",
+      "approvedAt": "2026-12-31T19:30:17Z"
+    },
+    {
       "id": "mrmodel.keybinds",
       "repo": "MrModelOS/serpantinum-keybinds",
       "commit": "68e23554ac4edc98ee9d322f5de2ca5fa4745bca",
