@@ -1364,6 +1364,33 @@
       "approvedAt": "2026-12-30T20:28:48Z"
     },
     {
+      "id": "kaleb.project-sessions",
+      "repo": "kleberzin245-GIT/serpantinum-project-sessions",
+      "commit": "aebddb176cac15812f592178f5133b38af47588b",
+      "version": "1.0.3",
+      "name": "Project sessions",
+      "description": "Close everything, resume in one click: browser pages, terminal commands and Neovim files. Reads local browser history.",
+      "authors": [
+        "Kaleb"
+      ],
+      "icon": "󰉋",
+      "permissions": [
+        "exec",
+        "compositor"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings"
+      ],
+      "preview": "https://raw.githubusercontent.com/kleberzin245-GIT/serpantinum-project-sessions/aebddb176cac15812f592178f5133b38af47588b/preview.png",
+      "addedAt": "2026-12-31T22:11:44Z",
+      "approvedAt": "2026-12-31T22:11:44Z"
+    },
+    {
       "id": "kleberzin245.checkbox-burst",
       "repo": "kleberzin245-GIT/checkbox-burst",
       "commit": "b4b61008827d9fbc0e68955fb8025d0b9e9efd3e",
