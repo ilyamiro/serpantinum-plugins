@@ -730,8 +730,8 @@
     {
       "id": "eclipsefatima.quick-lens",
       "repo": "eclipseFATIMA/serpantinum-quick-lens",
-      "commit": "96ae070c8e5ce90098d9ce0acf73d73604a56081",
-      "version": "2.0.0",
+      "commit": "f4a5fb5817c481bac98234f46e88fe7ad147dd09",
+      "version": "2.1.0",
       "name": "Quick Lens",
       "description": "Circle to search, Live Text OCR, inline translation (translate.googleapis.com with api.mymemory.translated.net fallback), and local QR scanner for Wayland. Inserts crops locally by default; optional URL upload uses tmpfiles.org (60-minute expiry).",
       "authors": [
@@ -752,9 +752,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-quick-lens/96ae070c8e5ce90098d9ce0acf73d73604a56081/preview.png",
+      "preview": "https://raw.githubusercontent.com/eclipseFATIMA/serpantinum-quick-lens/f4a5fb5817c481bac98234f46e88fe7ad147dd09/preview.png",
       "addedAt": "2026-12-29T15:12:44Z",
-      "approvedAt": "2026-12-29T21:36:18Z"
+      "approvedAt": "2026-12-31T19:30:29Z"
     },
     {
       "id": "eclipsefatima.retro-player",
