@@ -1946,6 +1946,38 @@
       "approvedAt": "2026-12-30T19:55:39Z"
     },
     {
+      "id": "serpantinum.better-clocks",
+      "repo": "ilyamiro/serpantinum-better-clocks",
+      "commit": "b6f1c4bdaca574c96e8bda34689634039345e34b",
+      "version": "1.0.0",
+      "name": "Better clocks",
+      "description": "Eight new clock widgets for the desktop, each with its own set of looks",
+      "authors": [
+        "ilyamiro"
+      ],
+      "icon": "󰥔",
+      "tags": [
+        "clock",
+        "time",
+        "widget",
+        "analog",
+        "digital",
+        "flip clock",
+        "binary",
+        "date"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/ilyamiro/serpantinum-better-clocks",
+      "license": "MIT",
+      "contributes": [
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-better-clocks/b6f1c4bdaca574c96e8bda34689634039345e34b/preview.png",
+      "addedAt": "2026-12-31T21:23:01Z",
+      "approvedAt": "2026-12-31T21:23:01Z"
+    },
+    {
       "id": "serpantinum.bongo-cat",
       "repo": "ilyamiro/serpantinum-bongo-cat",
       "commit": "8647372892d2bec0d495394db655a9662b6cd960",
