@@ -36,10 +36,10 @@
     {
       "id": "akksh.orb-assistant",
       "repo": "helo-pro/orb-assistant",
-      "commit": "cbe94fa586bc66212d1dc2a53e0a21936612f9c4",
-      "version": "0.3.0",
+      "commit": "6a96fffb2898196639b3aad79d295173f2ba2924",
+      "version": "2.0.0",
       "name": "Orb Assistant",
-      "description": "An aurora desktop assistant with Codex chat, image attachments, screen capture and optional local dictation.",
+      "description": "Desktop Codex chat with an animated aurora orb, flowing colour effects, screenshot capture, multiple image attachments, structured answers and a dedicated follow-up typing pill.",
       "authors": [
         "Orb Assistant contributors"
       ],
@@ -59,9 +59,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/helo-pro/orb-assistant/cbe94fa586bc66212d1dc2a53e0a21936612f9c4/preview.png",
+      "preview": "https://raw.githubusercontent.com/helo-pro/orb-assistant/6a96fffb2898196639b3aad79d295173f2ba2924/preview.png",
       "addedAt": "2026-12-29T13:53:41Z",
-      "approvedAt": "2026-12-29T19:43:51Z"
+      "approvedAt": "2026-12-31T19:29:51Z"
     },
     {
       "id": "archupdater.packages",
