@@ -2287,8 +2287,8 @@
     {
       "id": "serpantinum.bongo-cat",
       "repo": "ilyamiro/serpantinum-bongo-cat",
-      "commit": "8647372892d2bec0d495394db655a9662b6cd960",
-      "version": "1.0.1",
+      "commit": "e2917b1bb62fad07ebbab4e0090413d26274c2f7",
+      "version": "1.0.2",
       "name": "Bongo Cat",
       "description": "A cat that drums along while you type and while music plays",
       "authors": [
@@ -2305,16 +2305,18 @@
         "media"
       ],
       "api": 1,
+      "serpantinum": ">=2.8.3",
       "homepage": "https://github.com/ilyamiro/serpantinum-bongo-cat",
       "license": "MIT",
       "contributes": [
         "barModules",
         "settings",
+        "settingsCards",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-bongo-cat/8647372892d2bec0d495394db655a9662b6cd960/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-bongo-cat/e2917b1bb62fad07ebbab4e0090413d26274c2f7/preview.png",
       "addedAt": "2026-12-26T19:55:06Z",
-      "approvedAt": "2026-12-26T21:08:02Z"
+      "approvedAt": "2027-01-01T20:52:28Z"
     },
     {
       "id": "serpantinum.connections",
