@@ -2214,8 +2214,8 @@
     {
       "id": "serpantinum.ai-usage",
       "repo": "ilyamiro/serpantinum-ai-usage",
-      "commit": "41070b228393005061ffba49e5ef12740de29106",
-      "version": "1.1.5",
+      "commit": "ef08ae24df92f926d6c9f23ed33f9214c94152c8",
+      "version": "1.1.6",
       "name": "AI Usage",
       "description": "Limits and tokens of Claude Code, Codex, Antigravity and OpenCode. Asks Anthropic, OpenAI, Google and OpenCode for your limits",
       "authors": [
@@ -2237,6 +2237,7 @@
         "network"
       ],
       "api": 1,
+      "serpantinum": ">=2.8.3",
       "homepage": "https://github.com/ilyamiro/serpantinum-ai-usage",
       "license": "MIT",
       "contributes": [
@@ -2244,11 +2245,12 @@
         "launcher",
         "menuItems",
         "popups",
-        "settings"
+        "settings",
+        "settingsCards"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-ai-usage/41070b228393005061ffba49e5ef12740de29106/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-ai-usage/ef08ae24df92f926d6c9f23ed33f9214c94152c8/preview.png",
       "addedAt": "2026-12-27T22:50:24Z",
-      "approvedAt": "2026-12-30T19:55:39Z"
+      "approvedAt": "2027-01-01T20:52:16Z"
     },
     {
       "id": "serpantinum.better-clocks",
