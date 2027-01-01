@@ -1406,8 +1406,8 @@
     {
       "id": "kaleb.project-sessions",
       "repo": "kleberzin245-GIT/serpantinum-project-sessions",
-      "commit": "aebddb176cac15812f592178f5133b38af47588b",
-      "version": "1.0.3",
+      "commit": "b12bc2bc2a1db4472ef9f47e3c0e7b2f02565b55",
+      "version": "1.1.0",
       "name": "Project sessions",
       "description": "Close everything, resume in one click: browser pages, terminal commands and Neovim files. Reads local browser history.",
       "authors": [
@@ -1426,7 +1426,7 @@
         "popups",
         "settings"
       ],
-      "preview": "https://raw.githubusercontent.com/kleberzin245-GIT/serpantinum-project-sessions/aebddb176cac15812f592178f5133b38af47588b/preview.png",
+      "preview": "https://raw.githubusercontent.com/kleberzin245-GIT/serpantinum-project-sessions/b12bc2bc2a1db4472ef9f47e3c0e7b2f02565b55/preview.png",
       "addedAt": "2026-12-31T22:11:44Z",
       "approvedAt": "2026-12-31T22:11:44Z"
     },
