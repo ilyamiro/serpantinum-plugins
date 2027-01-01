@@ -2012,8 +2012,8 @@
     {
       "id": "serpantinum.better-clocks",
       "repo": "ilyamiro/serpantinum-better-clocks",
-      "commit": "b6f1c4bdaca574c96e8bda34689634039345e34b",
-      "version": "1.0.0",
+      "commit": "c45e5327f0dfcb4069fd38726165fd471201eb46",
+      "version": "1.0.1",
       "name": "Better clocks",
       "description": "Eight new clock widgets for the desktop, each with its own set of looks",
       "authors": [
@@ -2037,9 +2037,9 @@
       "contributes": [
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-better-clocks/b6f1c4bdaca574c96e8bda34689634039345e34b/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-better-clocks/c45e5327f0dfcb4069fd38726165fd471201eb46/preview.png",
       "addedAt": "2026-12-31T21:23:01Z",
-      "approvedAt": "2026-12-31T21:23:01Z"
+      "approvedAt": "2027-01-01T00:07:25Z"
     },
     {
       "id": "serpantinum.bongo-cat",
