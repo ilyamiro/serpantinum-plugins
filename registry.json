@@ -2527,8 +2527,8 @@
     {
       "id": "serpantinum.icons",
       "repo": "ilyamiro/serpantinum-icons",
-      "commit": "0a5c9534f41247e80afb99195c209720787bf078",
-      "version": "1.0.0",
+      "commit": "f69dd22d5977c88de224cd51e0a667b72f38ce23",
+      "version": "1.0.1",
       "name": "Icons",
       "description": "Change the icon theme: 14 designs, 50 recommended themes, an online store and your own files. Folders can take any color",
       "authors": [
@@ -2555,11 +2555,12 @@
         "barModules",
         "launcher",
         "menuItems",
-        "popups"
+        "popups",
+        "settingsCards"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-icons/0a5c9534f41247e80afb99195c209720787bf078/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-icons/f69dd22d5977c88de224cd51e0a667b72f38ce23/preview.png",
       "addedAt": "2026-12-30T21:36:19Z",
-      "approvedAt": "2026-12-30T21:36:19Z"
+      "approvedAt": "2027-01-01T20:53:43Z"
     },
     {
       "id": "serpantinum.phone-connect",
