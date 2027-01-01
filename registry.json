@@ -1216,6 +1216,43 @@
       "approvedAt": "2026-12-30T23:45:49Z"
     },
     {
+      "id": "hamza-abdelmoumene.window-light",
+      "repo": "hamza-abdelmoumene/serpantinum-window-light",
+      "commit": "b452749e0b0339e8757b6c8f25db68bdc2de4090",
+      "version": "1.0.0",
+      "name": "Window Light",
+      "description": "Sunlight falls through a window onto your desktop, and moves and changes colour with the real sun outside. At night it is the moon. Shows sunrise, sunset, the golden hour and how long the day is. Worked out on your computer, without the internet.",
+      "authors": [
+        "Hamza-Abdelmoumene"
+      ],
+      "icon": "󰖛",
+      "tags": [
+        "sun",
+        "sunset",
+        "golden hour",
+        "moon",
+        "daylight",
+        "weather",
+        "ambient"
+      ],
+      "permissions": [
+        "location"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/hamza-abdelmoumene/serpantinum-window-light",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-window-light/b452749e0b0339e8757b6c8f25db68bdc2de4090/preview.png",
+      "addedAt": "2027-01-01T20:27:25Z",
+      "approvedAt": "2027-01-01T20:27:25Z"
+    },
+    {
       "id": "ignatiliya.cover-wallpaper",
       "repo": "ignatiliya1/serpantinum-cover-wallpaper",
       "commit": "a5493c7c4e221c2d799e03d1c8f011e6fa66a6ce",
