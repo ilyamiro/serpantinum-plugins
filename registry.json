@@ -2872,6 +2872,41 @@
       "preview": "https://raw.githubusercontent.com/Yeppy-max/serpantinum-depth/eb4f2e3901de3f9e9729b212edecb817597d98d8/preview.png",
       "addedAt": "2026-12-29T21:35:48Z",
       "approvedAt": "2026-12-29T21:35:48Z"
+    },
+    {
+      "id": "zxcwauuu.bird-overview",
+      "repo": "zxcwauuu/bird-overview",
+      "commit": "90e3321110b96e30390eb1d2636452fd9180b2a1",
+      "version": "1.0.0",
+      "name": "Bird Overview",
+      "description": "Scrollable Hyprland workspace overview with Alt+Tab ping-pong mode, workspace app labels, and in-shell settings.",
+      "authors": [
+        "zxcwauuu",
+        "yayuuu",
+        "Vaxry"
+      ],
+      "icon": "󰕮",
+      "tags": [
+        "hyprland",
+        "overview",
+        "alttab",
+        "workspaces",
+        "windows"
+      ],
+      "permissions": [
+        "exec",
+        "compositor"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/zxcwauuu/bird-overview",
+      "license": "BSD-3-Clause",
+      "contributes": [
+        "settingsTabs"
+      ],
+      "preview": "https://raw.githubusercontent.com/zxcwauuu/bird-overview/90e3321110b96e30390eb1d2636452fd9180b2a1/preview.png",
+      "addedAt": "2027-01-01T15:15:02Z",
+      "approvedAt": "2027-01-01T15:15:02Z"
     }
   ],
   "revoked": [
