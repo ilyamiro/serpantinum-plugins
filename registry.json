@@ -2485,8 +2485,8 @@
     {
       "id": "serpantinum.google-calendar",
       "repo": "ilyamiro/serpantinum-google-calendar",
-      "commit": "e9328f87bdf11fee024d26ed5f6830938ec98797",
-      "version": "1.0.2",
+      "commit": "6dccbbc5a240b441b2c3b3e9a0bbc0b650c58fe8",
+      "version": "1.0.3",
       "name": "Google Calendar",
       "description": "Your Google Calendar in a large window, in the bar, and in the calendar popup",
       "authors": [
@@ -2515,11 +2515,12 @@
         "launcher",
         "menuItems",
         "settings",
+        "settingsCards",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-google-calendar/e9328f87bdf11fee024d26ed5f6830938ec98797/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-google-calendar/6dccbbc5a240b441b2c3b3e9a0bbc0b650c58fe8/preview.png",
       "addedAt": "2026-12-29T15:58:39Z",
-      "approvedAt": "2026-12-30T19:47:17Z"
+      "approvedAt": "2027-01-01T20:53:03Z"
     },
     {
       "id": "serpantinum.icons",
