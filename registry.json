@@ -2603,8 +2603,8 @@
     {
       "id": "serpantinum.pusheen",
       "repo": "ilyamiro/serpantinum-pusheen",
-      "commit": "dc188a9b2ef81df7d916dbe10a91be59202ff6b8",
-      "version": "1.0.0",
+      "commit": "32543c9cbcf996db0975b0827189d00b5861876d",
+      "version": "1.0.1",
       "name": "Pusheen",
       "description": "A cozy Pusheen cat for your bar and desktop with real animated poses, live reactions, snacks and play",
       "authors": [
@@ -2635,11 +2635,12 @@
         "menuItems",
         "popups",
         "settings",
+        "settingsCards",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-pusheen/dc188a9b2ef81df7d916dbe10a91be59202ff6b8/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-pusheen/32543c9cbcf996db0975b0827189d00b5861876d/preview.png",
       "addedAt": "2026-12-31T12:47:07Z",
-      "approvedAt": "2026-12-31T12:47:07Z"
+      "approvedAt": "2027-01-01T20:54:08Z"
     },
     {
       "id": "serpantinum.radio",
