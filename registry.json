@@ -2740,12 +2740,13 @@
     {
       "id": "sirovael.music-player",
       "repo": "Sirovael/serpantinum-music-player",
-      "commit": "6a28eeb724958084748f4c5588f5e3a0490d61a2",
-      "version": "1.4.0",
+      "commit": "9e1c530d43cbd02eb327876b2fa507c4def8b3ab",
+      "version": "1.5.1",
       "name": "Music player and downloader",
-      "description": "Download music and play it. Search YouTube Music and SoundCloud, save songs as audio files in your Music folder, sort them into playlists, and play them offline with synced lyrics, a sound ring, looks and widgets. Searches and downloads go to YouTube and SoundCloud, missing lyrics come from lrclib.net.",
+      "description": "Download music and play it. Search YouTube Music and SoundCloud, save songs as audio files with their lyrics in your Music folder, sort them into playlists, and play them offline with synced lyrics, a sound ring, looks and widgets. Plays from your own Jellyfin server too. Searches and downloads go to YouTube and SoundCloud, missing lyrics come from lrclib.net.",
       "authors": [
-        "Sirovael"
+        "Sirovael",
+        "mus138"
       ],
       "icon": "󰌳",
       "tags": [
@@ -2756,6 +2757,7 @@
         "youtube",
         "playlist",
         "lyrics",
+        "jellyfin",
         "visualizer"
       ],
       "permissions": [
@@ -2776,9 +2778,9 @@
         "settingsTabs",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/Sirovael/serpantinum-music-player/6a28eeb724958084748f4c5588f5e3a0490d61a2/preview.png",
+      "preview": "https://raw.githubusercontent.com/Sirovael/serpantinum-music-player/9e1c530d43cbd02eb327876b2fa507c4def8b3ab/preview.png",
       "addedAt": "2026-12-30T20:30:00Z",
-      "approvedAt": "2026-12-31T19:30:42Z"
+      "approvedAt": "2027-01-01T20:28:51Z"
     },
     {
       "id": "spectra142.sticky-notes",
