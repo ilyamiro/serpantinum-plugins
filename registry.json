@@ -1138,6 +1138,46 @@
       "approvedAt": "2026-12-30T23:46:03Z"
     },
     {
+      "id": "hamza-abdelmoumene.dynamic-island-drop",
+      "repo": "hamza-abdelmoumene/serpantinum-dynamic-island-drop",
+      "commit": "6ff6855cbc6ac9f34edea72dfafbd9e656f60ae5",
+      "version": "1.0.0",
+      "name": "Dynamic Island Drop",
+      "description": "Media, AI chat, agent activity and a drop shelf above your windows.",
+      "authors": [
+        "Hamza-Abdelmoumene",
+        "MrQuster"
+      ],
+      "icon": "󰎆",
+      "tags": [
+        "media",
+        "mpris",
+        "files",
+        "chat",
+        "hover"
+      ],
+      "permissions": [
+        "media",
+        "audio",
+        "notifications",
+        "exec",
+        "network",
+        "ipc"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "menuItems",
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-dynamic-island-drop/6ff6855cbc6ac9f34edea72dfafbd9e656f60ae5/preview.png",
+      "addedAt": "2027-01-01T10:24:06Z",
+      "approvedAt": "2027-01-01T10:24:06Z"
+    },
+    {
       "id": "hamza-abdelmoumene.time-capsule",
       "repo": "hamza-abdelmoumene/serpantinum-time-capsule",
       "commit": "e4c59657dbd48da56b1366f48c3255189eb961ab",
