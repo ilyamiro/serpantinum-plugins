@@ -1098,6 +1098,42 @@
       "approvedAt": "2026-12-31T19:30:05Z"
     },
     {
+      "id": "hamza-abdelmoumene.darkroom",
+      "repo": "hamza-abdelmoumene/serpantinum-darkroom",
+      "commit": "ed47ea07ef014741a34e98cc683f4767648d9cd3",
+      "version": "1.0.0",
+      "name": "Darkroom",
+      "description": "New screenshots develop like photos in red light and hang on a line to dry. Click one to open it, drag it into an app, copy it or throw it in the bin. Uses wl-copy and gio if you have them.",
+      "authors": [
+        "Hamza-Abdelmoumene"
+      ],
+      "icon": "󰄄",
+      "tags": [
+        "screenshots",
+        "photos",
+        "gallery",
+        "images",
+        "clipboard",
+        "fun"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/hamza-abdelmoumene/serpantinum-darkroom",
+      "license": "MIT",
+      "contributes": [
+        "barModules",
+        "popups",
+        "settings",
+        "widgets"
+      ],
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-darkroom/ed47ea07ef014741a34e98cc683f4767648d9cd3/preview.png",
+      "addedAt": "2027-01-01T20:27:55Z",
+      "approvedAt": "2027-01-01T20:27:55Z"
+    },
+    {
       "id": "hamza-abdelmoumene.departures",
       "repo": "hamza-abdelmoumene/serpantinum-departures",
       "commit": "3491768ccc079bfa5294297028c39efc5ca3b105",
