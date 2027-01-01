@@ -1590,8 +1590,8 @@
     {
       "id": "mrmodel.shelf",
       "repo": "MrModelOS/serpantinum-shelf",
-      "commit": "2e772df61ec9f4bebf77dcc1235780d94f03dd1f",
-      "version": "1.0.0",
+      "commit": "312bbd9a12a20616fef32f9a97041858bab8954d",
+      "version": "1.0.3",
       "name": "Shelf",
       "description": "Collect files, links and text in stacks at the screen edge. Scroll through items, drag files together or pack them into a ZIP.",
       "authors": [
@@ -1615,9 +1615,9 @@
         "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/MrModelOS/serpantinum-shelf/2e772df61ec9f4bebf77dcc1235780d94f03dd1f/preview.png",
+      "preview": "https://raw.githubusercontent.com/MrModelOS/serpantinum-shelf/312bbd9a12a20616fef32f9a97041858bab8954d/preview.png",
       "addedAt": "2026-12-31T14:56:51Z",
-      "approvedAt": "2026-12-31T14:56:51Z"
+      "approvedAt": "2027-01-01T10:23:34Z"
     },
     {
       "id": "mrquster.dynamic-island",
