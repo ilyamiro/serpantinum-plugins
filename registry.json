@@ -2714,8 +2714,8 @@
     {
       "id": "serpantinum.world-news",
       "repo": "ilyamiro/serpantinum-world-news",
-      "commit": "a7653e6b07d067c37cd27ab1c1383afe54ef7bba",
-      "version": "1.0.1",
+      "commit": "fb518af7cd985b673d70a8cb1db8d6e036b286e6",
+      "version": "1.0.2",
       "name": "World news",
       "description": "News from 250 sources in 35 languages, with a front page, a news map, a reader and a widget in five looks",
       "authors": [
@@ -2745,11 +2745,12 @@
         "menuItems",
         "popups",
         "settings",
+        "settingsCards",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-world-news/a7653e6b07d067c37cd27ab1c1383afe54ef7bba/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-world-news/fb518af7cd985b673d70a8cb1db8d6e036b286e6/preview.png",
       "addedAt": "2026-12-30T16:57:39Z",
-      "approvedAt": "2026-12-30T19:47:46Z"
+      "approvedAt": "2027-01-01T20:54:40Z"
     },
     {
       "id": "sirovael.music-player",
