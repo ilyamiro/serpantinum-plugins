@@ -1479,6 +1479,29 @@
       "approvedAt": "2026-12-31T14:57:07Z"
     },
     {
+      "id": "lumkmoo.quick-cli",
+      "repo": "lumkmoo/serpantinum-quick-cli",
+      "commit": "77f40b8f89bb841576cd761219ecbc273995f6ec",
+      "version": "1.0.2",
+      "name": "quick-cli",
+      "description": "A terminal in quick actions",
+      "authors": [
+        "lumkmoo"
+      ],
+      "permissions": [
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.0",
+      "license": "MIT",
+      "contributes": [
+        "quickActions"
+      ],
+      "preview": "https://raw.githubusercontent.com/lumkmoo/serpantinum-quick-cli/77f40b8f89bb841576cd761219ecbc273995f6ec/preview.png",
+      "addedAt": "2027-01-01T10:23:44Z",
+      "approvedAt": "2027-01-01T10:23:44Z"
+    },
+    {
       "id": "lumkmoo.usbtool",
       "repo": "lumkmoo/serpantinum-usbtool",
       "commit": "df07f09bfa807ac7988a10566cac160325923129",
