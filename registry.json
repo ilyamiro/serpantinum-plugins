@@ -1098,6 +1098,41 @@
       "approvedAt": "2026-12-31T19:30:05Z"
     },
     {
+      "id": "hamza-abdelmoumene.curve-eq",
+      "repo": "hamza-abdelmoumene/serpantinum-curve-eq",
+      "commit": "26a78a78058a08b24686eaf8c25781893b54b6e1",
+      "version": "1.0.0",
+      "name": "Curve EQ",
+      "description": "Draw the sound: a curve over Serpantinum's own equalizer, with the live spectrum behind it, a preamp against distortion, 24 presets and your own, and effects such as telephone, next room and concert hall.",
+      "authors": [
+        "Hamza-Abdelmoumene"
+      ],
+      "icon": "󰺢",
+      "tags": [
+        "equalizer",
+        "music",
+        "audio",
+        "effects",
+        "spectrum",
+        "pipewire"
+      ],
+      "permissions": [
+        "audio",
+        "media",
+        "exec"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "homepage": "https://github.com/hamza-abdelmoumene/serpantinum-curve-eq",
+      "license": "MIT",
+      "contributes": [
+        "additions"
+      ],
+      "preview": "https://raw.githubusercontent.com/hamza-abdelmoumene/serpantinum-curve-eq/26a78a78058a08b24686eaf8c25781893b54b6e1/preview.png",
+      "addedAt": "2027-01-01T20:28:07Z",
+      "approvedAt": "2027-01-01T20:28:07Z"
+    },
+    {
       "id": "hamza-abdelmoumene.darkroom",
       "repo": "hamza-abdelmoumene/serpantinum-darkroom",
       "commit": "ed47ea07ef014741a34e98cc683f4767648d9cd3",
