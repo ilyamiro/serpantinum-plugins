@@ -2354,8 +2354,8 @@
     {
       "id": "serpantinum.countdown",
       "repo": "ilyamiro/serpantinum-countdown",
-      "commit": "ae01d064708799f7e3e7110e0d62cc152d5767c8",
-      "version": "1.0.0",
+      "commit": "ebee4ed8cd9652dd110ce7e832b8c153699c1882",
+      "version": "1.0.1",
       "name": "Countdown",
       "description": "Counts down to a date and time you pick, in the bar and on the desktop",
       "authors": [
@@ -2381,11 +2381,12 @@
         "menuItems",
         "popups",
         "settings",
+        "settingsCards",
         "widgets"
       ],
-      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-countdown/ae01d064708799f7e3e7110e0d62cc152d5767c8/preview.png",
+      "preview": "https://raw.githubusercontent.com/ilyamiro/serpantinum-countdown/ebee4ed8cd9652dd110ce7e832b8c153699c1882/preview.png",
       "addedAt": "2026-12-31T18:43:46Z",
-      "approvedAt": "2026-12-31T18:43:46Z"
+      "approvedAt": "2027-01-01T20:52:38Z"
     },
     {
       "id": "serpantinum.cursors",
