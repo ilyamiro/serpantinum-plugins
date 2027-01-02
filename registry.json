@@ -1098,6 +1098,34 @@
       "approvedAt": "2026-12-31T19:30:05Z"
     },
     {
+      "id": "goutham.ruler",
+      "repo": "gouthamkrishnap/serpantinum-ruler",
+      "commit": "699fbaa491339566c47a93782caf23e25d9442c2",
+      "version": "1.0.0",
+      "name": "Screen ruler",
+      "description": "Measure anything on screen, snapping to edges, and copy the size",
+      "authors": [
+        "gouthamkrishnap"
+      ],
+      "icon": "󰑭",
+      "permissions": [
+        "exec",
+        "clipboard"
+      ],
+      "api": 1,
+      "serpantinum": ">=2.8.3",
+      "license": "MIT",
+      "contributes": [
+        "additions",
+        "menuItems",
+        "settings",
+        "windows"
+      ],
+      "preview": "https://raw.githubusercontent.com/gouthamkrishnap/serpantinum-ruler/699fbaa491339566c47a93782caf23e25d9442c2/preview.png",
+      "addedAt": "2027-01-02T10:22:21Z",
+      "approvedAt": "2027-01-02T10:22:21Z"
+    },
+    {
       "id": "hamza-abdelmoumene.curve-eq",
       "repo": "hamza-abdelmoumene/serpantinum-curve-eq",
       "commit": "26a78a78058a08b24686eaf8c25781893b54b6e1",
