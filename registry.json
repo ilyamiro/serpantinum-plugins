@@ -266,8 +266,8 @@
     {
       "id": "blueberry.keybinds",
       "repo": "BlueBerry2100/serpantinum-keybinds-plugin",
-      "commit": "7f3ee26fecd3dc28c48de91c83a3d04cd8aa71ba",
-      "version": "2.3.1",
+      "commit": "88b0a15134b901fbf60108780b0daa621016abc8",
+      "version": "2.4.0",
       "name": "Keyboard shortcuts",
       "description": "Search, record and edit keyboard shortcuts for Hyprland, Niri, Sway, Mango and Umbriel. Check conflicts before saving.",
       "authors": [
@@ -294,11 +294,12 @@
       "license": "AGPL-3.0-or-later",
       "contributes": [
         "menuItems",
+        "settings",
         "windows"
       ],
-      "preview": "https://raw.githubusercontent.com/BlueBerry2100/serpantinum-keybinds-plugin/7f3ee26fecd3dc28c48de91c83a3d04cd8aa71ba/preview.png",
+      "preview": "https://raw.githubusercontent.com/BlueBerry2100/serpantinum-keybinds-plugin/88b0a15134b901fbf60108780b0daa621016abc8/preview.png",
       "addedAt": "2026-12-27T13:49:49Z",
-      "approvedAt": "2026-12-30T11:52:57Z"
+      "approvedAt": "2027-01-02T10:22:33Z"
     },
     {
       "id": "chelovek231.atmosphere",
